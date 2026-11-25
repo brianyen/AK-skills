@@ -13,12 +13,12 @@ document.addEventListener("click", (e) => {
 })
 
 answerOptionsDropdownEl.addEventListener("click", () => {
-    if (answerOptionsSelect.style.display != "block") {
-        answerOptionsSelect.style.display = "block";
+    if (answerOptionsSelectEl.style.display != "block") {
+        answerOptionsSelectEl.style.display = "block";
         answerOptionsDropdownEl.classList.toggle('open');
         answerOptionsFilterEl.focus();
     } else {
-        answerOptionsSelect.style.display = "none";
+        answerOptionsSelectEl.style.display = "none";
         answerOptionsDropdownEl.classList.remove('open');
     }
 })
@@ -27,9 +27,9 @@ answerOptionsFilterEl.addEventListener("input", (e) => {
     toMatch = answerOptionsFilterEl.value.toUpperCase();
     for (let option of answerOptionsSelectEl.getElementsByClassName("options-item")) {
         if (option.getAttribute("value").toUpperCase().startsWith(toMatch)) {
-            options.style.display = "block";
+            option.style.display = "block";
         } else {
-            options.style.display = "none";
+            option.style.display = "none";
         }
     }
 })
@@ -44,14 +44,13 @@ function loadCharacters() {
     })
     .then(data => {
         characters = data;
-        let names = data.map(c => c["name"]);
-        for (let name of names) {
+        for (let char of characters) {
             let option = document.createElement("div");
             option.className = "options-item";
-            option.setAttribute("value", name);
-            option.textContent = name;
+            option.setAttribute("value", char["id"]);
+            option.textContent = char["name"];
             option.addEventListener("click", (e) => {
-                console.log(e.getAttribute("value"));
+                console.log(e.target.getAttribute("value"));
                 // submit the answer
                 answerOptionsSelectEl.style.display = "none";
                 answerOptionsFilterEl.textContent = "";
