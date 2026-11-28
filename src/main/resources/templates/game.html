@@ -9,10 +9,14 @@
     <a href="/" id="go-home" class="go-home">Arknights Skills Quiz</a>
     <div id="help-button">Help Placeholder</div>
 </div>
+<div id="answer-popup" class="hidden">
+    <div id="answer-operator-name-display"></div>
+    <img id="answer-portrait-display">
+</div>
 <div id="question-display">
-    <div id="skill-name-display"></div>
-    <img id="icon-display">
-    <div id="description-display"></div>
+    <div id="question-skill-name-display"></div>
+    <img id="question-icon-display">
+    <div id="question-description-display"></div>
 </div>
 <div id="answer-display">
     <div class="options-toggle" id="answer-options-toggle">
@@ -24,6 +28,8 @@
         </div>
     </div>
 </div>
+<a href="/game?mode=icons" id="replay-icons-button" class="play-button hidden">Replay Quiz (Skill Icons)</a>
+<a href="/game?mode=descriptions" id="replay-descriptions-button" class="play-button hidden">Replay Quiz (Skill Descriptions)</a>
 <script th:src="@{/js/game.js}"></script>
 </body>
 

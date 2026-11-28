@@ -3,9 +3,13 @@ let answerOptionsDropdownEl = document.getElementById("answer-options-dropdown")
 let answerOptionsSelectEl = document.getElementById("answer-options-select");
 let answerOptionsFilterEl = document.getElementById("answer-options-filter");
 
-let skillNameDisplayEl = document.getElementById("skill-name-display");
-let iconDisplayEl = document.getElementById("icon-display");
-let descriptionDisplayEl = document.getElementById("description-display");
+let questionSkillNameDisplayEl = document.getElementById("question-skill-name-display");
+let questionIconDisplayEl = document.getElementById("question-icon-display");
+let questionDescriptionDisplayEl = document.getElementById("question-description-display");
+
+let answerPopupEl = document.getElementById("answer-popup");
+let answerOperatorNameEl = document.getElementById("answer-operator-name-display");
+let answerPortraitEl = document.getElementById("answer-portrait-display");
 
 let characters = null;
 let params = new URLSearchParams(document.location.search);
@@ -13,31 +17,36 @@ let mode = params.get("mode") || localStorage.getItem("mode");
 localStorage.setItem("mode", mode);
 let questionId;
 
+let score = 0;
+
 document.addEventListener("click", (e) => {
     if (!answerOptionsToggleEl.contains(e.target)) {
-        answerOptionsSelectEl.style.display = "none";
+        answerOptionsSelectEl.classList.add("hidden");
         answerOptionsDropdownEl.classList.remove("open");
     }
 })
 
-answerOptionsDropdownEl.addEventListener("click", () => {
-    if (answerOptionsSelectEl.style.display != "block") {
-        answerOptionsSelectEl.style.display = "block";
-        answerOptionsDropdownEl.classList.toggle('open');
+answerOptionsDropdownEl.addEventListener("click", () => { // make escape close this menu
+    if (answerOptionsSelectEl.classList.contains("hidden")) {
+        answerOptionsSelectEl.classList.remove("hidden");
+        answerOptionsDropdownEl.classList.add('open');
         answerOptionsFilterEl.focus();
     } else {
-        answerOptionsSelectEl.style.display = "none";
+        answerOptionsSelectEl.classList.add("hidden");
         answerOptionsDropdownEl.classList.remove('open');
     }
 })
 
 answerOptionsFilterEl.addEventListener("input", (e) => {
+    answerOptionsSelectEl.classList.remove("hidden");
+    answerOptionsDropdownEl.classList.add('open');
+    answerOptionsFilterEl.focus();
     toMatch = answerOptionsFilterEl.value.toUpperCase();
     for (let option of answerOptionsSelectEl.getElementsByClassName("options-item")) {
         if (option.getAttribute("value").toUpperCase().startsWith(toMatch)) {
-            option.style.display = "block";
+            option.classList.remove("hidden");
         } else {
-            option.style.display = "none";
+            option.classList.add("hidden");
         }
     }
 })
@@ -51,7 +60,7 @@ function loadCharacters() {
         return response.json()
     })
     .then(data => {
-        characters = data;
+        characters = data.sort();
         for (let char of characters) {
             let option = document.createElement("div");
             option.className = "options-item";
@@ -60,7 +69,7 @@ function loadCharacters() {
             option.addEventListener("click", (e) => {
                 console.log(e.target.getAttribute("value"));
                 submitAnswer(e.target.getAttribute("value"));
-                answerOptionsSelectEl.style.display = "none";
+                answerOptionsSelectEl.classList.add("hidden");
                 answerOptionsFilterEl.textContent = "";
                 answerOptionsDropdownEl.classList.remove("open");
             })
@@ -97,7 +106,7 @@ function requestQuestion() {
         return response.json()
     })
     .then(data => {
-        skillNameDisplayEl.innerHTML = data["name"];
+        questionSkillNameDisplayEl.innerHTML = data["name"];
         console.log(data);
         questionId = data["id"];
         if (mode === "icons") {
@@ -109,19 +118,62 @@ function requestQuestion() {
 }
 
 function displayIcon(iconUrl) {
-    descriptionDisplayEl.style.display = "none";
-    iconDisplayEl.style.display = "block";
-    iconDisplayEl.src = iconUrl;
+    questionDescriptionDisplayEl.classList.add("hidden");
+    questionIconDisplayEl.classList.remove("hidden");
+    questionDescriptionDisplayEl.innerHTML = "";
+    questionIconDisplayEl.src = iconUrl;
 }
 
 function displayDescription(description) {
-    descriptionDisplayEl.style.display = "block";
-    iconDisplayEl.style.display = "none";
-    descriptionDisplayEl.innerHTML = description;
+    questionDescriptionDisplayEl.classList.remove("hidden");
+    questionIconDisplayEl.classList.add("hidden");
+    questionDescriptionDisplayEl.innerHTML = description;
+    questionIconDisplayEl.src = "";
 }
 
 function submitAnswer(name) {
+    fetch("/api/answer", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ questionId: questionId, answerName: name })
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Network response not ok (answer sent)");
+        }
+    })
+    .then(data => {
+        answerPopupEl.classList.remove("hidden");
+        answerPortraitEl.src = data["portraitUrl"];
+        answerOperatorNameEl.innerHTML = data["name"];
+        if (data["correct"]) {
+            handleCorrectAnswer(data);
+        } else {
+            handleIncorrectAnswer(data);
+        }
+    })
+}
 
+function handleCorrectAnswer(data) {
+    // make a nice animation later, make it green
+    // also later make it so this has a button where you can hide it i guess
+
+    setTimeout(() => {
+        answerPopupEl.classList.add("hidden");
+        score++;
+        requestQuestion();
+        console.log("current score: " + score);
+    }, 3000);
+}
+
+function handleIncorrectAnswer(data) {
+    // make a nice animation later, make it red
+    // also later make it so this has a button where you can hide it i guess
+    console.log("final score: " + score);
+
+    for (let el of document.querySelector(".play-button")) {
+        el.classList.remove("hidden");
+    }
 }
 
 loadCharacters();
