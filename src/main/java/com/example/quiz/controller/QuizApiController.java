@@ -1,6 +1,7 @@
 package com.example.quiz.controller;
 
 import com.example.quiz.dto.CharacterSummary;
+import com.example.quiz.dto.QuestionDto;
 import com.example.quiz.service.QuizService;
 import org.springframework.web.bind.annotation.*;
 
@@ -19,5 +20,10 @@ public class QuizApiController {
     @GetMapping("/characters")
     public List<CharacterSummary> characters() {
         return quizService.getAllCharacters();
+    }
+
+    @GetMapping("/question")
+    public QuestionDto questions(@RequestParam(defaultValue = "icons") String mode) {
+        return quizService.getQuestion(mode);
     }
 }

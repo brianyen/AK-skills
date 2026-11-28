@@ -52,7 +52,7 @@ public class Skill {
         this.type = type;
         this.activation = activation;
         this.rangeExtension = rangeExtension;
-        this.icon = icon;
+        this.icon = "skills/" + id + ".webp";
         this.initialSp = initialSp;
         this.spCost = spCost;
         this.duration = duration;
@@ -62,5 +62,11 @@ public class Skill {
     public String getName() { return name; }
     public String getDescription() { return description; }
     public String getIcon() { return icon; }
+    public String getType() { return type; }
+    public String getActivation() { return activation; }
+    public String getRangeExtension() { return rangeExtension; }
+    public Integer getInitialSp() { return initialSp; }
+    public Integer getSpCost() { return spCost; }
+    public Integer getDuration() { return duration; }
     public Set<GameCharacter> getCharacters() { return characters; }
 }
