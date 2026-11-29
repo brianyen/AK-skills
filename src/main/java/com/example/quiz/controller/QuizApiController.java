@@ -1,5 +1,7 @@
 package com.example.quiz.controller;
 
+import com.example.quiz.dto.AnswerRequest;
+import com.example.quiz.dto.AnswerResult;
 import com.example.quiz.dto.CharacterSummary;
 import com.example.quiz.dto.QuestionDto;
 import com.example.quiz.service.QuizService;
@@ -25,5 +27,10 @@ public class QuizApiController {
     @GetMapping("/question")
     public QuestionDto questions(@RequestParam(defaultValue = "icons") String mode) {
         return quizService.getQuestion(mode);
+    }
+
+    @PostMapping("/answer")
+    public AnswerResult answers(@RequestBody() AnswerRequest request) {
+        return quizService.checkAnswer(request.skillId(), request.characterId());
     }
 }

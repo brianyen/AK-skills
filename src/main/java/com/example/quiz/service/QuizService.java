@@ -1,11 +1,15 @@
 package com.example.quiz.service;
 
+import com.example.quiz.config.DataLoader;
+import com.example.quiz.dto.AnswerResult;
 import com.example.quiz.dto.CharacterSummary;
 import com.example.quiz.dto.QuestionDto;
 import com.example.quiz.model.GameCharacter;
 import com.example.quiz.model.Skill;
 import com.example.quiz.repository.GameCharacterRepository;
 import com.example.quiz.repository.SkillRepository;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.data.domain.Sort;
@@ -19,6 +23,8 @@ import java.util.concurrent.ThreadLocalRandom;
 
 @Service
 public class QuizService {
+
+    private static final Logger log = LoggerFactory.getLogger(QuizService.class);
 
     private final GameCharacterRepository characterRepo;
     private final SkillRepository skillRepo;
@@ -57,6 +63,23 @@ public class QuizService {
         } else {
             throw new IllegalStateException("Question request not accepted");
         }
+    }
+
+    @Transactional(readOnly = true)
+    public AnswerResult checkAnswer(String skillId, String characterId) {
+        List<GameCharacter> matches = skillRepo.findCharactersBySkillId(skillId);
+        List<String> portraits = new ArrayList<>();
+        List<String> names = new ArrayList<>();
+        boolean correct = false;
+
+        for (GameCharacter c : matches) {
+            portraits.add(imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
+            names.add(c.getName());
+            if (c.getId().equals(characterId)) {
+                correct = true;
+            }
+        }
+        return new AnswerResult(correct, portraits, names);
     }
 
     @EventListener(ApplicationReadyEvent.class)

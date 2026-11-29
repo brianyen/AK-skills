@@ -131,21 +131,26 @@ function displayDescription(description) {
     questionIconDisplayEl.src = "";
 }
 
-function submitAnswer(name) {
+function submitAnswer(id) {
     fetch("/api/answer", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ questionId: questionId, answerName: name })
+        body: JSON.stringify({ skillId: questionId, characterId: id })
     })
     .then(response => {
         if (!response.ok) {
             throw new Error("Network response not ok (answer sent)");
         }
+        return response.json();
     })
     .then(data => {
         answerPopupEl.classList.remove("hidden");
-        answerPortraitEl.src = data["portraitUrl"];
-        answerOperatorNameEl.innerHTML = data["name"];
+        console.log(data);
+        if (data["portraitUrls"].length < 1) {
+            throw new Error("Received no correct answers from server")
+        }
+        answerPortraitEl.src = data["portraitUrls"][0];
+        answerOperatorNameEl.innerHTML = data["names"][0];
         if (data["correct"]) {
             handleCorrectAnswer(data);
         } else {
@@ -171,7 +176,7 @@ function handleIncorrectAnswer(data) {
     // also later make it so this has a button where you can hide it i guess
     console.log("final score: " + score);
 
-    for (let el of document.querySelector(".play-button")) {
+    for (let el of document.getElementsByClassName("play-button")) {
         el.classList.remove("hidden");
     }
 }
