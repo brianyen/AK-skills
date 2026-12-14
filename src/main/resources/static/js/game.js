@@ -6,6 +6,17 @@ let answerOptionsFilterEl = document.getElementById("answer-options-filter");
 let questionSkillNameDisplayEl = document.getElementById("question-skill-name-display");
 let questionIconDisplayEl = document.getElementById("question-icon-display");
 let questionDescriptionDisplayEl = document.getElementById("question-description-display");
+let questionDescriptionTextEl = document.getElementById("description-text");
+let questionDescriptionRangeEl = document.getElementById("description-range");
+
+let questionDescriptionActivationEl = document.getElementById("description-activation-mechanics");
+let questionDescriptionActivationTypeEl = document.getElementById("description-activation-type");
+let questionDescriptionActivationRegenEl = document.getElementById("description-activation-regen");
+
+let questionDescriptionNumbersEl = document.getElementById("description-numbers");
+let questionDescriptionNumbersInitialSpEl = document.getElementById("description-numbers-initial-sp");
+let questionDescriptionNumbersSpCostEl = document.getElementById("description-numbers-sp-cost");
+let questionDescriptionNumbersDurationEl = document.getElementById("description-numbers-skill-duration");
 
 let answerPopupEl = document.getElementById("answer-popup");
 let answerOperatorNameEl = document.getElementById("answer-operator-name-display");
@@ -16,6 +27,7 @@ let params = new URLSearchParams(document.location.search);
 let mode = params.get("mode") || localStorage.getItem("mode");
 localStorage.setItem("mode", mode);
 let questionId;
+let answerUp = false;
 
 let score = 0;
 
@@ -112,7 +124,7 @@ function requestQuestion() {
         if (mode === "icons") {
             displayIcon(data["iconUrl"]);
         } else if (mode === "descriptions") {
-            displayDescription(data["description"]);
+            displayDescription(data);
         }
     })
 }
@@ -127,11 +139,67 @@ function displayIcon(iconUrl) {
 function displayDescription(description) {
     questionDescriptionDisplayEl.classList.remove("hidden");
     questionIconDisplayEl.classList.add("hidden");
-    questionDescriptionDisplayEl.innerHTML = description;
+
+    questionDescriptionTextEl.innerHTML = description["description"];
+
+    switch (description["activation"]) {
+        case "auto":
+            questionDescriptionActivationTypeEl.innerHTML = "Auto Trigger";
+            break;
+        case "manual":
+            questionDescriptionActivationTypeEl.innerHTML = "Manual Trigger";
+            break;
+        case "passive": 
+            questionDescriptionActivationTypeEl.innerHTML = "Passive Trigger";
+            break;
+        default:
+            questionDescriptionActivationTypeEl.innerHTML = "N/A";
+            break;
+    }
+
+    switch (description["type"]) {
+        case "automatic":
+            questionDescriptionActivationRegenEl.innerHTML = "Auto Recovery";
+            questionDescriptionActivationRegenEl.style.backgroundColor = "#5dd15d";
+            break;
+        case "offensive":
+            questionDescriptionActivationRegenEl.innerHTML = "Offensive Recovery";
+            questionDescriptionActivationRegenEl.style.backgroundColor = "#ff751a";
+            break;
+        case "defensive": 
+            questionDescriptionActivationRegenEl.innerHTML = "Defensive Recovery";
+            questionDescriptionActivationRegenEl.style.backgroundColor = "#fcba03";
+            break;
+        default:
+            questionDescriptionActivationRegenEl.innerHTML = "N/A";
+            questionDescriptionActivationRegenEl.style.backgroundColor = "#5a5a5a";
+            break;
+    }
+
+    if (description["rangeExtension"].includes("null")) {
+        questionDescriptionRangeEl.display = "none";
+    } else {
+        questionDescriptionRangeEl.display = "block";
+        questionDescriptionRangeEl.innerHTML = "placeholder for img"
+    }
+
+    let initSp = description["initialSp"];
+    questionDescriptionNumbersInitialSpEl.innerHTML = (initSp != null && initSp >= 0) ? initSp + " initial SP" : "--";
+
+    let spCost = description["spCost"];
+    questionDescriptionNumbersSpCostEl.innerHTML = (spCost != null && spCost >= 0) ? spCost + " SP cost" : "--";
+
+    let duration = description["duration"];
+    questionDescriptionNumbersDurationEl.innerHTML = (spCost != null && spCost >= 0) ? spCost + " seconds" : "--";
+
     questionIconDisplayEl.src = "";
 }
 
 function submitAnswer(id) {
+    if (answerUp) {
+        return;
+    }
+
     fetch("/api/answer", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -164,9 +232,11 @@ function handleCorrectAnswer(data) {
     // also later make it so this has a button where you can hide it i guess
 
     setTimeout(() => {
+        answerUp = true;
         answerPopupEl.classList.add("hidden");
         score++;
         requestQuestion();
+        answerUp = false;
         console.log("current score: " + score);
     }, 3000);
 }
@@ -179,6 +249,10 @@ function handleIncorrectAnswer(data) {
     for (let el of document.getElementsByClassName("play-button")) {
         el.classList.remove("hidden");
     }
+}
+
+function hideAnswerPopup(askQuestion) {
+    
 }
 
 loadCharacters();

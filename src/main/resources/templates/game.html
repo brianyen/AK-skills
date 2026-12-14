@@ -16,7 +16,19 @@
 <div id="question-display">
     <div id="question-skill-name-display"></div>
     <img id="question-icon-display">
-    <div id="question-description-display"></div>
+    <div id="question-description-display">
+        <div class="description-flex-item" id="description-activation-mechanics">
+            <div class="description-activation-flex-item" id="description-activation-type"></div>
+            <div class="description-activation-flex-item" id="description-activation-regen"></div>
+        </div>
+        <div class="description-flex-item" id="description-text"></div>
+        <div class="description-flex-item" id="description-range"></div>
+        <div class="description-flex-item" id="description-numbers">
+            <div class="description-numbers-flex-item" id="description-numbers-initial-sp"></div>
+            <div class="description-numbers-flex-item" id="description-numbers-sp-cost"></div>
+            <div class="description-numbers-flex-item" id="description-numbers-skill-duration"></div>
+        </div>
+    </div>
 </div>
 <div id="answer-display">
     <div class="options-toggle" id="answer-options-toggle">
@@ -28,8 +40,10 @@
         </div>
     </div>
 </div>
-<a href="/game?mode=icons" id="replay-icons-button" class="play-button hidden">Replay Quiz (Skill Icons)</a>
-<a href="/game?mode=descriptions" id="replay-descriptions-button" class="play-button hidden">Replay Quiz (Skill Descriptions)</a>
+<div id="play-buttons-div">
+    <a href="/game?mode=icons" id="replay-icons-button" class="play-button hidden">Replay Quiz (Skill Icons)</a>
+    <a href="/game?mode=descriptions" id="replay-descriptions-button" class="play-button hidden">Replay Quiz (Skill Descriptions)</a>
+</div>
 <script th:src="@{/js/game.js}"></script>
 </body>
 

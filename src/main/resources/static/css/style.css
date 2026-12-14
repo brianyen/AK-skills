@@ -18,6 +18,28 @@ body {
     min-height: 100vh;
 }
 
+#answer-display {
+    text-align: center;
+}
+#answer-popup {
+    text-align: center;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 3px solid rgba(165, 88, 163, 0.1);
+    background-color: #111111;
+    padding: 15px;
+}
+#description-activation-type {
+    border-radius: 5px;
+    background-color: #333333;
+    padding: 5px;
+}
+#description-activation-regen {
+    border-radius: 5px;
+    padding: 3px;
+}
 #go-home {
     flex: 75%;
     font-size: 36px;
@@ -29,14 +51,56 @@ body {
     flex-direction: column;
     align-items: center;
 }
+#question-display {
+    text-align: center;
+    margin: 20px;
+}
+#question-description-display {
+    border: 3px solid rgba(165, 88, 163, 0.1);
+    padding: 10px;
+    background-color: #111111;
+    max-width: 75%;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#question-icon-display {
+    margin: 5px;
+    border: 3px solid rgba(165, 88, 163, 0.1);
+}
+#question-skill-name-display {
+    border: 3px solid rgba(165, 88, 163, 0.1);
+    padding: 10px;
+    background-color: #111111;
+    margin: 3px;
+    max-width: 50%;
+    width: fit-content;
+    margin-inline: auto;
+}
 #top-bar {
     width: auto;
     display: flex;
     margin: 20px;
 }
 
+.description-flex-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+.description-activation-flex-item {
+    flex: none;
+}
+.description-numbers-flex-item {
+    flex: none;
+    min-width: 30px;
+    outline: 3px solid #333333;
+    padding: 5px;
+}
 .hidden {
-    display: none;
+    display: none !important; 
 }
 .play-button {
     outline: 3px solid #111111;
