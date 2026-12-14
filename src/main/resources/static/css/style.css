@@ -30,6 +30,7 @@ body {
     border: 3px solid rgba(165, 88, 163, 0.1);
     background-color: #111111;
     padding: 15px;
+    z-index: 2;
 }
 #answer-options-filter {
     font-family: "Lucida Console", monospace; 
@@ -44,6 +45,10 @@ body {
 }
 #answer-options-toggle {
     position: relative;
+}
+#answer-options-size-wrapper {
+    max-height: 200px;
+    overflow-y: scroll;
 }
 #description-activation-type {
     border-radius: 5px;
@@ -91,6 +96,11 @@ body {
     max-width: 50%;
     width: fit-content;
     margin-inline: auto;
+}
+#score-display {
+    position: relative;
+    margin-bottom: 15px;
+    text-align: center;
 }
 #top-bar {
     width: auto;
@@ -156,8 +166,6 @@ body {
     padding: 1px;
     margin-inline: auto;
     justify-self: center;
-    max-height: 200px;
-    overflow-y: scroll;
 }
 .options-select::before {
     content: "";
@@ -183,13 +191,13 @@ body {
     position: absolute;
     pointer-events: none;
 }
-.options-select > div {
+.options-item {
     padding: 2px;
     padding-top: 3px;
     padding-bottom: 3px;
     cursor: pointer;
 }
-.options-select > div:hover {
+.options-item:hover {
     background-color: #727272;
 }
 .play-button {

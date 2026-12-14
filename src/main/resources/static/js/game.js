@@ -2,6 +2,7 @@ let answerOptionsToggleEl = document.getElementById("answer-options-toggle");
 let answerOptionsDropdownEl = document.getElementById("answer-options-dropdown");
 let answerOptionsSelectEl = document.getElementById("answer-options-select");
 let answerOptionsFilterEl = document.getElementById("answer-options-filter");
+let answerOptionsSizeWrapperEl = document.getElementById("answer-options-size-wrapper");
 
 let questionSkillNameDisplayEl = document.getElementById("question-skill-name-display");
 let questionIconDisplayEl = document.getElementById("question-icon-display");
@@ -21,6 +22,7 @@ let questionDescriptionNumbersDurationEl = document.getElementById("description-
 let answerPopupEl = document.getElementById("answer-popup");
 let answerOperatorNameEl = document.getElementById("answer-operator-name-display");
 let answerPortraitEl = document.getElementById("answer-portrait-display");
+let scoreDisplayEl = document.getElementById("score-display");
 
 let characters = null;
 let params = new URLSearchParams(document.location.search);
@@ -61,6 +63,12 @@ answerOptionsFilterEl.addEventListener("input", (e) => {
             option.classList.add("hidden");
         }
     }
+    if (answerOptionsSelectEl.getElementsByClassName("hidden").length == 
+            answerOptionsSelectEl.getElementsByClassName("options-item").length) {
+        answerOptionsSelectEl.classList.add("hidden");
+    } else {
+        answerOptionsSelectEl.classList.remove("hidden");
+    }
 })
 
 function loadCharacters() {
@@ -100,7 +108,7 @@ function loadCharacters() {
                     option.click();
                 }
             })
-            answerOptionsSelectEl.appendChild(option);
+            answerOptionsSizeWrapperEl.appendChild(option);
         }
     })
     .catch((error) => console.error("Error:", error));
@@ -230,14 +238,14 @@ function submitAnswer(id) {
 function handleCorrectAnswer(data) {
     // make a nice animation later, make it green
     // also later make it so this has a button where you can hide it i guess
+    score++;
+    scoreDisplayEl.innerHTML = "Current Score: " + score;
+    answerUp = true;
 
     setTimeout(() => {
-        answerUp = true;
         answerPopupEl.classList.add("hidden");
-        score++;
         requestQuestion();
         answerUp = false;
-        console.log("current score: " + score);
     }, 3000);
 }
 
