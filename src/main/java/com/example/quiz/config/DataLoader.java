@@ -56,6 +56,7 @@ public class DataLoader implements CommandLineRunner {
                     s.id(),
                     s.name(),
                     s.description(),
+                    s.extraDescription(),
                     s.type(),
                     s.activation(),
                     s.rangeExtension(),

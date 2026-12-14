@@ -5,6 +5,7 @@ public record QuestionDto(
         String name,
         String iconUrl,
         String description,
+        String extraDescription,
         String type,
         String activation,
         String rangeExtension,
@@ -13,11 +14,11 @@ public record QuestionDto(
         Double duration
 ) {
     public QuestionDto(String id, String name, String iconUrl) {
-        this(id, name, iconUrl, null, null, null, null, null, null, null);
+        this(id, name, iconUrl, null, null, null, null, null, null, null, null);
     }
 
-    public QuestionDto(String id, String name, String description, String type, String activation,
+    public QuestionDto(String id, String name, String description, String extraDescription, String type, String activation,
                        String rangeExtension, Double initialSp, Double spCost, Double duration) {
-        this(id, name, null, description, type, activation, rangeExtension, initialSp, spCost, duration);
+        this(id, name, null, description, extraDescription, type, activation, rangeExtension, initialSp, spCost, duration);
     }
 }

@@ -59,13 +59,13 @@ answerOptionsFilterEl.addEventListener("input", (e) => {
     answerOptionsFilterEl.focus();
     toMatch = answerOptionsFilterEl.value.toUpperCase();
     for (let option of answerOptionsSelectEl.getElementsByClassName("options-item")) {
-        if (option.getAttribute("value").toUpperCase().startsWith(toMatch)) {
+        if (option.innerHTML.toUpperCase().startsWith(toMatch)) {
             option.classList.remove("hidden");
         } else {
             option.classList.add("hidden");
         }
     }
-    if (answerOptionsSelectEl.getElementsByClassName("hidden").length == 
+    if (answerOptionsSelectEl.getElementsByClassName("hidden").length === 
             answerOptionsSelectEl.getElementsByClassName("options-item").length) {
         answerOptionsSelectEl.classList.add("hidden");
     } else {
@@ -150,6 +150,9 @@ function displayDescription(description) {
     questionIconDisplayEl.classList.add("hidden");
 
     questionDescriptionTextEl.innerHTML = description["description"];
+    if (description["extraDescription"] != null) {
+        questionDescriptionTextEl.innerHTML += `<br><tag style='color: #ff751a'>${description["extraDescription"]}</tag>`
+    }
 
     switch (description["activation"]) {
         case "auto":
@@ -185,7 +188,7 @@ function displayDescription(description) {
             break;
     }
 
-    if (description["rangeExtension"].includes("null")) {
+    if (description["rangeExtension"] === "/images/") {
         questionDescriptionRangeEl.display = "none";
     } else {
         questionDescriptionRangeEl.display = "block";
@@ -208,6 +211,9 @@ function submitAnswer(id) {
     if (answerUp) {
         return;
     }
+
+    answerOptionsFilterEl.value = "";
+    answerOptionsFilterEl.dispatchEvent(new Event('input', { bubbles: true }));
 
     fetch("/api/answer", {
         method: "POST",

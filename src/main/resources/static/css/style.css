@@ -64,6 +64,9 @@ body {
     border-radius: 5px;
     padding: 3px;
 }
+#description-text {
+    display: block;
+}
 #go-home {
     flex: 75%;
     font-size: 36px;

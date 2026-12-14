@@ -14,6 +14,9 @@ public class Skill {
     @Column(length = 2000)
     private String description;
 
+    @Column(length = 2000)
+    private String extraDescription;
+
     private String type;
     private String activation;
 
@@ -38,6 +41,7 @@ public class Skill {
             String id,
             String name,
             String description,
+            String extraDescription,
             String type,
             String activation,
             String rangeExtension,
@@ -49,6 +53,7 @@ public class Skill {
         this.id = id;
         this.name = name;
         this.description = description;
+        this.extraDescription = extraDescription;
         this.type = type;
         this.activation = activation;
         this.rangeExtension = rangeExtension;
@@ -61,6 +66,7 @@ public class Skill {
     public String getId() { return id; }
     public String getName() { return name; }
     public String getDescription() { return description; }
+    public String getExtraDescription() { return extraDescription; }
     public String getIcon() { return icon; }
     public String getType() { return type; }
     public String getActivation() { return activation; }
