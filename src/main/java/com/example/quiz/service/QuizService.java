@@ -75,11 +75,11 @@ public class QuizService {
         for (GameCharacter c : matches) {
             if (c.getId().equals(characterId)) {
                 names.add(0, c.getName());
-                portraits.add(0, imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
+                portraits.add(0, imageUrls.url("portraits/" + c.getPortrait() + ".png"));
                 correct = true;
             } else {
                 names.add(c.getName());
-                portraits.add(imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
+                portraits.add(imageUrls.url("portraits/" + c.getPortrait() + ".png"));
             }
         }
         return new AnswerResult(correct, portraits, names);

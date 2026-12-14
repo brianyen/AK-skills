@@ -20,9 +20,9 @@ public class Skill {
     private String rangeExtension;
     private String icon;
 
-    private Integer initialSp;
-    private Integer spCost;
-    private Integer duration;
+    private Double initialSp;
+    private Double spCost;
+    private Double duration;
 
     @ManyToMany
     @JoinTable(
@@ -42,9 +42,9 @@ public class Skill {
             String activation,
             String rangeExtension,
             String icon,
-            Integer initialSp,
-            Integer spCost,
-            Integer duration
+            Double initialSp,
+            Double spCost,
+            Double duration
     ) {
         this.id = id;
         this.name = name;
@@ -52,7 +52,7 @@ public class Skill {
         this.type = type;
         this.activation = activation;
         this.rangeExtension = rangeExtension;
-        this.icon = "skills/" + id + ".webp";
+        this.icon = "skills/" + id + ".png";
         this.initialSp = initialSp;
         this.spCost = spCost;
         this.duration = duration;
@@ -65,8 +65,8 @@ public class Skill {
     public String getType() { return type; }
     public String getActivation() { return activation; }
     public String getRangeExtension() { return rangeExtension; }
-    public Integer getInitialSp() { return initialSp; }
-    public Integer getSpCost() { return spCost; }
-    public Integer getDuration() { return duration; }
+    public Double getInitialSp() { return initialSp; }
+    public Double getSpCost() { return spCost; }
+    public Double getDuration() { return duration; }
     public Set<GameCharacter> getCharacters() { return characters; }
 }

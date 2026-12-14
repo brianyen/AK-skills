@@ -11,5 +11,5 @@ public record SkillJson(
         String rangeExtension,
         String icon,
         List<String> characters,
-        List<Integer> attributes
+        List<Double> attributes
 ) {}

@@ -8,16 +8,16 @@ public record QuestionDto(
         String type,
         String activation,
         String rangeExtension,
-        Integer initialSp,
-        Integer spCost,
-        Integer duration
+        Double initialSp,
+        Double spCost,
+        Double duration
 ) {
     public QuestionDto(String id, String name, String iconUrl) {
         this(id, name, iconUrl, null, null, null, null, null, null, null);
     }
 
     public QuestionDto(String id, String name, String description, String type, String activation,
-                       String rangeExtension, Integer initialSp, Integer spCost, Integer duration) {
+                       String rangeExtension, Double initialSp, Double spCost, Double duration) {
         this(id, name, null, description, type, activation, rangeExtension, initialSp, spCost, duration);
     }
 }
