@@ -10,6 +10,8 @@ let questionSkillNameDisplayEl = document.getElementById("question-skill-name-di
 let questionIconDisplayEl = document.getElementById("question-icon-display");
 let questionDescriptionDisplayEl = document.getElementById("question-description-display");
 let questionDescriptionTextEl = document.getElementById("description-text");
+let questionNormalDescriptionTextEl = document.getElementById("normal-description-text");
+let questionOrangeDescriptionTextEl = document.getElementById("orange-description-text");
 let questionDescriptionRangeEl = document.getElementById("description-range");
 
 let questionDescriptionActivationEl = document.getElementById("description-activation-mechanics");
@@ -149,9 +151,12 @@ function displayDescription(description) {
     questionDescriptionDisplayEl.classList.remove("hidden");
     questionIconDisplayEl.classList.add("hidden");
 
-    questionDescriptionTextEl.innerHTML = description["description"];
-    if (description["extraDescription"] != null) {
-        questionDescriptionTextEl.innerHTML += `<br><tag style='color: #ff751a'>${description["extraDescription"]}</tag>`
+    questionNormalDescriptionTextEl.textContent = description["description"];
+    if (description["extraDescription"] === "") {
+        questionOrangeDescriptionTextEl.classList.add("invisible");
+    } else {
+        questionOrangeDescriptionTextEl.textContent = description["extraDescription"];
+        questionOrangeDescriptionTextEl.classList.remove("invisible");
     }
 
     switch (description["activation"]) {
@@ -271,6 +276,15 @@ function handleIncorrectAnswer(data) {
     for (let el of document.getElementsByClassName("play-button")) {
         el.classList.remove("hidden");
     }
+
+    setTimeout(() => {
+        answerUp = false;
+        answerPopupEl.classList.remove("show");
+        setTimeout(() => {
+            answerPopupEl.classList.add("invisible");
+            answerPopupEl.classList.remove("glow-red");
+        }, 750)
+    }, 2250);
 
     scoreDisplayEl.innerHTML = "Final Score: " + score;
 }

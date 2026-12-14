@@ -66,10 +66,14 @@ body {
 }
 #description-text {
     display: block;
+    white-space: pre-line;
 }
 #go-home {
     flex: 75%;
     font-size: 36px;
+}
+#orange-description-text {
+    color: #ff751a;
 }
 #play-buttons-div {
     top: 200px;

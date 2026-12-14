@@ -189,7 +189,7 @@
   {
     "id": "for-scaring-beasts",
     "name": "\"For Scaring Beasts\"",
-    "description": "Passive Effect: Each Ore \"Killer\" can be manually detonated once armed, which deals 250% of ATK as Physical damage to all enemies within range and Stuns them for 3 seconds Active Effect: Obtain an \"Ore Killer\" immediately",
+    "description": "Passive Effect: Each Ore \"Killer\" can be manually detonated once armed, which deals 250% of ATK as Physical damage to all enemies within range and Stuns them for 3 seconds\nActive Effect: Obtain an \"Ore Killer\" immediately",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -206,7 +206,7 @@
   {
     "id": "for-stubborn-rocks",
     "name": "\"For Stubborn Rocks\"",
-    "description": "Passive Effect: Ore \"Killer\" Attack Range expands, and detonating one detonates all armed Ore \"Killers\" simultaneously; all enemies in range take 250% of ATK as Physical damage twice, and have DEF -25% (does not stack) for 5 seconds Active Effect: Obtain an \"Ore Killer\" immediately",
+    "description": "Passive Effect: Ore \"Killer\" Attack Range expands, and detonating one detonates all armed Ore \"Killers\" simultaneously; all enemies in range take 250% of ATK as Physical damage twice, and have DEF -25% (does not stack) for 5 seconds\nActive Effect: Obtain an \"Ore Killer\" immediately",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -597,7 +597,7 @@
   {
     "id": "the-bosak-tempest",
     "name": "\"The Bosak Tempest\"",
-    "description": "Passive Effect: When a trap is triggered, Slows all surrounding targets and inflicts 35% Fragile, lasting for 7s Active Effect: Attack Interval reduces; ATK +90%; Attacks prioritize enemies affected by GRZMOT Mines",
+    "description": "Passive Effect: When a trap is triggered, Slows all surrounding targets and inflicts 35% Fragile, lasting for 7s\nActive Effect: Attack Interval reduces; ATK +90%; Attacks prioritize enemies affected by GRZMOT Mines",
     "extra-description": "Skill activation grants 40 ammo and the skill ends when all ammo is used (Can manually deactivate skill); Gains 2 traps when this skill ends",
     "type": "automatic",
     "activation": "manual",
@@ -699,7 +699,7 @@
   {
     "id": "zona-maritima-personal",
     "name": "\"Zona Marítima Personal\"",
-    "description": "Passive Effect: Attack Range increases Activation Effect: Throws Alchemical Units at 4 Operators with the lowest Block; for 23s, enemies within the defined area have ATK -15%, DEF -35%, RES -35% (does not stack), and also take 210% ATK as Arts damage per second. These effects gradually increase (reaching max values after 15s: ATK -30%, DEF -50%, RES -50%, take 390% ATK as Arts damage per second)",
+    "description": "Passive Effect: Attack Range increases\nActivation Effect: Throws Alchemical Units at 4 Operators with the lowest Block; for 23s, enemies within the defined area have ATK -15%, DEF -35%, RES -35% (does not stack), and also take 210% ATK as Arts damage per second. These effects gradually increase (reaching max values after 15s: ATK -30%, DEF -50%, RES -50%, take 390% ATK as Arts damage per second)",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -733,7 +733,7 @@
   {
     "id": "execute",
     "name": "'Execute'",
-    "description": "When this skill is equipped, restores device HP over time after the device is deployed. On activation, the device loses 1 HP every 0.5 seconds, and grants the Operator in front 1 SP and a Barrier equal to 5% of Operator's Max HP. Immediately activates the devices on the field. Stops attacking and gains a Barrier equal to 10% of her Max HP every 0.5 seconds (Barrier cannot exceed 80% of Max HP)",
+    "description": "When this skill is equipped, restores device HP over time after the device is deployed. On activation, the device loses 1 HP every 0.5 seconds, and grants the Operator in front 1 SP and a Barrier equal to 5% of Operator's Max HP.\nImmediately activates the devices on the field. Stops attacking and gains a Barrier equal to 10% of her Max HP every 0.5 seconds (Barrier cannot exceed 80% of Max HP)",
     "extra-description": "Gains 1 Device when skill ends",
     "type": "automatic",
     "activation": "manual",
@@ -750,7 +750,7 @@
   {
     "id": "fortify",
     "name": "'Fortify'",
-    "description": "When this skill is equipped, Device grants the Operator in front extra DEF +80% ATK, +80% DEF, and simultaneously attack all blocked enemies; Device grants +1 Block to the Operator in front and +55% DEF, but devices lose 2% Max HP every second",
+    "description": "When this skill is equipped, Device grants the Operator in front extra DEF\n+80% ATK, +80% DEF, and simultaneously attack all blocked enemies; Device grants +1 Block to the Operator in front and +55% DEF, but devices lose 2% Max HP every second",
     "extra-description": "Gains 1 Device on skill activation",
     "type": "automatic",
     "activation": "manual",
@@ -1022,7 +1022,7 @@
   {
     "id": "all-dominating-fight",
     "name": "All-Dominating Fight",
-    "description": "Passive Effect: Stone trigger range and damage range expand, dealing 380% ATK as Arts damage Active Effect: Stops attacking but Attack Range expands; grants 8 stones, then any stones above the limit are placed within Attack Range, prioritizing tiles with enemies; when manually placing stones within Attack Range, stones can be placed on tiles with enemies and Talent 1 deploys up to 3 additional stones at the cost of an equal amount of ammo",
+    "description": "Passive Effect: Stone trigger range and damage range expand, dealing 380% ATK as Arts damage\nActive Effect: Stops attacking but Attack Range expands; grants 8 stones, then any stones above the limit are placed within Attack Range, prioritizing tiles with enemies; when manually placing stones within Attack Range, stones can be placed on tiles with enemies and Talent 1 deploys up to 3 additional stones at the cost of an equal amount of ammo",
     "extra-description": "Skill activation grants 20 ammo, skill ends when manually deactivated or stones are depleted, any ammo remaining is refunded as stones",
     "type": "automatic",
     "activation": "manual",
@@ -1073,7 +1073,7 @@
   {
     "id": "along-the-easterlies",
     "name": "Along the Easterlies",
-    "description": "Stops attacking, gradually recovers 20 DP in total While skill is active, restores the HP of surrounding allied Operators equal to 25% of Operator's ATK every second, and increases their ASPD by +25 if they are deployed facing the same direction as Operator",
+    "description": "Stops attacking, gradually recovers 20 DP in total\nWhile skill is active, restores the HP of surrounding allied Operators equal to 25% of Operator's ATK every second, and increases their ASPD by +25 if they are deployed facing the same direction as Operator",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -1090,7 +1090,7 @@
   {
     "id": "amidst-pleasant-melodies",
     "name": "Amidst Pleasant Melodies",
-    "description": "Passive: Summons may be deployed on ranged tiles and deals Arts damage Active: Operator and her summons deal 450% ATK as Arts damage to 2 enemies within Attack Range and Bind them for 3 seconds",
+    "description": "Passive: Summons may be deployed on ranged tiles and deals Arts damage\nActive: Operator and her summons deal 450% ATK as Arts damage to 2 enemies within Attack Range and Bind them for 3 seconds",
     "extra-description": "After the skill ends, retrieve all summons with less than 50% HP; Can store 2 charge(s)",
     "type": "automatic",
     "activation": "manual",
@@ -1328,7 +1328,7 @@
   {
     "id": "area-overwatch",
     "name": "Area Overwatch",
-    "description": "Passive: When the sandbeast retreats, recover all bullets that hit in the area Automatic: Attack Range increases, ATK +120%, sandbeast redeployment time -40%",
+    "description": "Passive: When the sandbeast retreats, recover all bullets that hit in the area\nAutomatic: Attack Range increases, ATK +120%, sandbeast redeployment time -40%",
     "extra-description": "Unlimited duration",
     "type": "offensive",
     "activation": "auto",
@@ -1811,7 +1811,7 @@
   {
     "id": "belua-multorum-es-capitums",
     "name": "Belua Multorum es Capitums",
-    "description": "DEF +120%, Block +2, more likely to be attacked by enemies; when defeated while skill is active, can also block enemies and benefits from skill effects until the retreats",
+    "description": "DEF +120%, Block +2, more likely to be attacked by enemies; when defeated while skill is active, <Substitute> can also block enemies and benefits from skill effects until the <Substitute> retreats",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -1845,7 +1845,7 @@
   {
     "id": "binding-clip",
     "name": "Binding \"Clip\"",
-    "description": "Passive: When a trap is triggered, deals 350% ATK as Physical damage and Binds the target for 3 seconds Active: Immediately gets 1 trap",
+    "description": "Passive: When a trap is triggered, deals 350% ATK as Physical damage and Binds the target for 3 seconds\nActive: Immediately gets 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -1896,7 +1896,7 @@
   {
     "id": "bionic-device",
     "name": "Bionic Device",
-    "description": "All Robotters gain 35% Physical and Arts Dodge Allies on Robotters' four adjacent tiles also gain the same buff",
+    "description": "All Robotters gain 35% Physical and Arts Dodge\nAllies on Robotters' four adjacent tiles also gain the same buff",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -1964,7 +1964,7 @@
   {
     "id": "blade-of-fleeting-shadows",
     "name": "Blade of Fleeting Shadows",
-    "description": "For the next attack, ATK is increased to 200%, and hits twice; Charged effect: Attack range +2, and hits 3 times",
+    "description": "For the next attack, ATK is increased to 200%, and hits twice;\nCharged effect: Attack range +2, and hits 3 times",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -1981,7 +1981,7 @@
   {
     "id": "blade-of-the-qarnsayf",
     "name": "Blade of the Qarnsayf",
-    "description": "Consumes 10 DP to fuse sword and staff, gaining increased Attack Range, +150% ATK, and attacking up to 3 targets simultaneously; When skill is active, can spend 15 DP to activate Equipment Alteration, extending skill duration by 15 seconds",
+    "description": "Consumes 10 DP to fuse sword and staff, gaining increased Attack Range, +150% ATK, and attacking up to 3 targets simultaneously;\nWhen skill is active, can spend 15 DP to activate Equipment Alteration, extending skill duration by 15 seconds",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -2338,8 +2338,8 @@
   {
     "id": "burden-of-cinder-and-ash",
     "name": "Burden of Cinder and Ash",
-    "description": "Passive: ATK +40% Attack interval increases slightly, Block +1, attacks stun targets for 1 second",
-    "extra-description": "Activation Effect: Can switch between the default state and the following state:",
+    "description": "Passive: ATK +40%\nActivation Effect: Can switch between the default state and the following state:\nAttack interval increases slightly, Block +1, attacks stun targets for 1 second",
+    "extra-description": "",
     "type": "automatic",
     "activation": "manual",
     "range-extension": "",
@@ -2372,7 +2372,7 @@
   {
     "id": "calcification",
     "name": "Calcification",
-    "description": "Restores the HP of all nearby allies per second by 35% of Operator's ATK The Arts damage taken by nearby enemies +55% and their Movement Speed -60%",
+    "description": "Restores the HP of all nearby allies per second by 35% of Operator's ATK\nThe Arts damage taken by nearby enemies +55% and their Movement Speed -60%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -2492,7 +2492,7 @@
     "id": "castled-king",
     "name": "Castled King",
     "description": "Attack Range expands, removes enemies' Invisibility, attacks deal 200% ATK as Physical damage and inflict 30% Fragile to targets in a straight line; immediately gains 9 DP, then gradually gains 24 DP",
-    "extra-description": "On first skill activation, swaps the DP Cost of the Operator with the highest Cost (Prioritizes Guard/Caster/Sniper Operator) with the lowest in the Deployment Waiting Zone. \"Eye of the Blizzard\" is deployable while skill is active",
+    "extra-description": "On first skill activation, swaps the DP Cost of the Operator with the highest Cost (Prioritizes Guard/Caster/Sniper Operator) with the lowest in the Deployment Waiting Zone.\n\"Eye of the Blizzard\" is deployable while skill is active",
     "type": "automatic",
     "activation": "manual",
     "range-extension": "",
@@ -2593,7 +2593,7 @@
   {
     "id": "chains-of-thanatos",
     "name": "Chains of Thanatos",
-    "description": "Passive Effect: will summon Thanatos, whose attacks hit 4 targets for 250% of ATK as Arts damage and have a 35% chance to inflict Fear for 1.5 seconds. Enemies inflicted with Fear within Attack Range will be defeated immediately if their HP is less than 280% of Operator's ATK. Active Effect: Swaps to .",
+    "description": "Passive Effect: <Substitute> will summon Thanatos, whose attacks hit 4 targets for 250% of ATK as Arts damage and have a 35% chance to inflict Fear for 1.5 seconds. Enemies inflicted with Fear within Attack Range will be defeated immediately if their HP is less than 280% of Operator's ATK.\nActive Effect: Swaps to <Substitute>.",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3110,7 +3110,7 @@
   {
     "id": "command-attack",
     "name": "Command - Attack",
-    "description": "Immediately gains 11 Deployment Points ATK +70%",
+    "description": "Immediately gains 11 Deployment Points\nATK +70%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3127,7 +3127,7 @@
   {
     "id": "command-defense",
     "name": "Command - Defense",
-    "description": "Immediately gains 3 Deployment Points Gradually obtains 8 DP during the skill duration; DEF +80%",
+    "description": "Immediately gains 3 Deployment Points\nGradually obtains 8 DP during the skill duration; DEF +80%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3382,7 +3382,7 @@
   {
     "id": "cooking",
     "name": "Cooking",
-    "description": "Start cooking and stops attacking for 10 seconds; DEF +80% Focuses on healing nearby allies after finishing cooking; ATK +80%",
+    "description": "Start cooking and stops attacking for 10 seconds; DEF +80%\nFocuses on healing nearby allies after finishing cooking; ATK +80%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3433,7 +3433,7 @@
   {
     "id": "corona-ablaze",
     "name": "Corona Ablaze",
-    "description": "ATK +140%; Stops attacking and continuously channels to alter the field: every 2.67 seconds, summons \"Heat Clusters\" traveling along 5 rows facing her direction; \"Heat Clusters\" explode when hitting an enemy to deal 250% of ATK as AoE Arts damage, and if the enemy is under Burn burst, deals Elemental damage instead Overload: \"Heat Cluster\" summoning interval is reduced to 2 seconds, and the range expands to up to 13 rows If a target is hit by multiple \"Heat Clusters\" from the same wave, subsequent ones only deal 15% damage",
+    "description": "ATK +140%; Stops attacking and continuously channels to alter the field: every 2.67 seconds, summons \"Heat Clusters\" traveling along 5 rows facing her direction; \"Heat Clusters\" explode when hitting an enemy to deal 250% of ATK as AoE Arts damage, and if the enemy is under Burn burst, deals Elemental damage instead\nOverload: \"Heat Cluster\" summoning interval is reduced to 2 seconds, and the range expands to up to 13 rows\nIf a target is hit by multiple \"Heat Clusters\" from the same wave, subsequent ones only deal 15% damage",
     "extra-description": "Skill can be manually deactivated",
     "type": "automatic",
     "activation": "manual",
@@ -3586,7 +3586,7 @@
   {
     "id": "cowardly-kensuke",
     "name": "Cowardly Kensuke",
-    "description": "When HP is above 50%, gains Vigor effect of +70% ATK The first time a Leader enemy appears on the field, Operator cannot attack for 15 seconds",
+    "description": "When HP is above 50%, gains Vigor effect of +70% ATK\nThe first time a Leader enemy appears on the field, Operator cannot attack for 15 seconds",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -3654,7 +3654,7 @@
   {
     "id": "creed-field",
     "name": "Creed Field",
-    "description": "ATK +50% All allies within range DEF +100%",
+    "description": "ATK +50%\nAll allies within range DEF +100%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3790,7 +3790,7 @@
   {
     "id": "crown-the-dead",
     "name": "Crown the Dead",
-    "description": "Passive Effect: A single Servant of Lamentation takes on a special form, which can only be upgraded using this skill up to 6 times Active Effect: Immediately deals 800% ATK as Arts damage to all enemies in range, then consumes a Servant of Lamentation to upgrade the special Servant and restore 20% of its Max HP (effect doubles if consumed Servant is upgraded); repeats 3 times",
+    "description": "Passive Effect: A single Servant of Lamentation takes on a special form, which can only be upgraded using this skill up to 6 times\nActive Effect: Immediately deals 800% ATK as Arts damage to all enemies in range, then consumes a Servant of Lamentation to upgrade the special Servant and restore 20% of its Max HP (effect doubles if consumed Servant is upgraded); repeats 3 times",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -3977,7 +3977,7 @@
   {
     "id": "dangerous-entity-removal",
     "name": "Dangerous Entity Removal",
-    "description": "Passive Effect: When a trap is triggered, deals 450% ATK as Physical damage and inflicts -35% DEF to the target for 5 seconds Active Effect: Immediately gain 1 trap",
+    "description": "Passive Effect: When a trap is triggered, deals 450% ATK as Physical damage and inflicts -35% DEF to the target for 5 seconds\nActive Effect: Immediately gain 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -4028,7 +4028,7 @@
   {
     "id": "dawn-piercing-blade",
     "name": "Dawn-Piercing Blade",
-    "description": "Passive Effect: will initially summon Thanatos, ASPD +60, attacks hit 4 targets for 230% of ATK as Weakness Damage. When Thanatos is on field, if Operator takes lethal damage or activates skills, he will summon Orpheus. Block +2, allied units within Attack Range gain 40% Physical and Arts Dodge, and recover up to 4 allied operators' HP equal to 35% ATK per second until ends. Active Effect: Swaps to .",
+    "description": "Passive Effect: <Substitute> will initially summon Thanatos, ASPD +60, attacks hit 4 targets for 230% of ATK as Weakness Damage. When Thanatos is on field, if Operator takes lethal damage or activates skills, he will summon Orpheus. Block +2, allied units within Attack Range gain 40% Physical and Arts Dodge, and recover up to 4 allied operators' HP equal to 35% ATK per second until <Substitute> ends.\nActive Effect: Swaps to <Substitute>.",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -4711,7 +4711,7 @@
   {
     "id": "dread-desire",
     "name": "Dread Desire",
-    "description": "Passive Effect: Whenever a Servant of Lamentation is created or upgraded, all surrounding enemies take 450% of Operator's ATK as Arts damage Active Effect: Resummons all Servants of Lamentation immediately; if there are none on the field, summons 1",
+    "description": "Passive Effect: Whenever a Servant of Lamentation is created or upgraded, all surrounding enemies take 450% of Operator's ATK as Arts damage\nActive Effect: Resummons all Servants of Lamentation immediately; if there are none on the field, summons 1",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -4830,7 +4830,7 @@
   {
     "id": "duetto",
     "name": "Duetto",
-    "description": "ASPD +60 Starting from the second use of the skill, ATK +60%",
+    "description": "ASPD +60\nStarting from the second use of the skill, ATK +60%",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -5017,7 +5017,7 @@
   {
     "id": "efficient-resupply",
     "name": "Efficient Resupply",
-    "description": "When this skill is equipped: Device gives an ally Operator 1 SP every 3.5s ATK +60%, DEF +60%, and attack all blocked enemies. Device boosted to grant 1 SP every 2s, but HP loss is doubled",
+    "description": "When this skill is equipped: Device gives an ally Operator 1 SP every 3.5s\nATK +60%, DEF +60%, and attack all blocked enemies. Device boosted to grant 1 SP every 2s, but HP loss is doubled",
     "extra-description": "Gains 1 device when skill expires",
     "type": "automatic",
     "activation": "manual",
@@ -5085,7 +5085,7 @@
   {
     "id": "elegance",
     "name": "Elegance",
-    "description": "Can switch between the original state and the following state: Attack interval slightly increased, ATK +60%, attacks slow the target for 1 second",
+    "description": "Can switch between the original state and the following state:\nAttack interval slightly increased, ATK +60%, attacks slow the target for 1 second",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -5187,7 +5187,7 @@
   {
     "id": "emp-benefaction",
     "name": "EMP Benefaction",
-    "description": "Attack range expands; when attacking, increases ATK to 240% Overload: when manually deactivated, fires all remaining ammo at random enemies within Attack Range",
+    "description": "Attack range expands; when attacking, increases ATK to 240%\nOverload: when manually deactivated, fires all remaining ammo at random enemies within Attack Range",
     "extra-description": "Skill activation grants 10 ammo, can manually deactivate skill",
     "type": "automatic",
     "activation": "manual",
@@ -5340,7 +5340,7 @@
   {
     "id": "enhanced-desert-tactics",
     "name": "Enhanced Desert Tactics",
-    "description": "+100% DEF Equipment Alteration: Consumes 10 DP to gain +100% ATK until skill ends",
+    "description": "+100% DEF\nEquipment Alteration: Consumes 10 DP to gain +100% ATK until skill ends",
     "extra-description": "Can use Equipment Alteration to activate skill when SP is full",
     "type": "automatic",
     "activation": "manual",
@@ -5510,7 +5510,7 @@
   {
     "id": "explosion-magic",
     "name": "Explosion Magic",
-    "description": "After Chanting for 5s, consumes 8 Mana to create an explosion in front of the unit at max range; explosion deals 390% ATK as Arts damage to surrounding enemies and causes high ground tiles to collapse, Stunning them for 4s Chanting can be extended for 10s; upon completion, consumes all remaining Mana; for every 8 additional Mana consumed, create 1 additional explosion",
+    "description": "After Chanting for 5s, consumes 8 Mana to create an explosion in front of the unit at max range; explosion deals 390% ATK as Arts damage to surrounding enemies and causes high ground tiles to collapse, Stunning them for 4s\nChanting can be extended for 10s; upon completion, consumes all remaining Mana; for every 8 additional Mana consumed, create 1 additional explosion",
     "extra-description": "Extended chanting can be manually deactivated",
     "type": "automatic",
     "activation": "auto",
@@ -5595,7 +5595,7 @@
   {
     "id": "extreme-firepower",
     "name": "Extreme Firepower",
-    "description": "When this skill is equipped: Device gives an ally Operator ATK +12% When activated, immediately gain a device. Attacks deal 200% of ATK as Physical damage, and device effects increase by 4x",
+    "description": "When this skill is equipped: Device gives an ally Operator ATK +12%\nWhen activated, immediately gain a device. Attacks deal 200% of ATK as Physical damage, and device effects increase by 4x",
     "extra-description": "All active devices are destroyed when skill expires",
     "type": "automatic",
     "activation": "manual",
@@ -6498,7 +6498,7 @@
   {
     "id": "full-moon-masquerade",
     "name": "Full Moon Masquerade",
-    "description": "Swaps between performing on the piano (starting) and organ timbres. Piano: ATK +110%, notes fly faster, notes pierce enemies, dealing Physical damage Organ: ASPD +140, notes deal Arts damage and fly slower",
+    "description": "Swaps between performing on the piano (starting) and organ timbres.\nPiano: ATK +110%, notes fly faster, notes pierce enemies, dealing Physical damage\nOrgan: ASPD +140, notes deal Arts damage and fly slower",
     "extra-description": "During Fever, the current timbre deals double strikes",
     "type": "offensive",
     "activation": "manual",
@@ -6923,7 +6923,7 @@
   {
     "id": "hand-in-hand",
     "name": "Hand in Hand",
-    "description": "Passive: Summons may be deployed on Ranged tiles; when a summon cannot find a target but is able to attack, it can coordinate attacks with other Operator summons within its range Active: Operator and her summons gain ATK +150%; when dealing damage to an enemy, that enemy is Slowed and receives 35% Arts Fragility for 2s Immediately gain 1 summon when the skill is activated",
+    "description": "Passive: Summons may be deployed on Ranged tiles; when a summon cannot find a target but is able to attack, it can coordinate attacks with other Operator summons within its range\nActive: Operator and her summons gain ATK +150%; when dealing damage to an enemy, that enemy is Slowed and receives 35% Arts Fragility for 2s\nImmediately gain 1 summon when the skill is activated",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -6957,7 +6957,7 @@
   {
     "id": "harp-of-orpheus",
     "name": "Harp of Orpheus",
-    "description": "Passive Effect: will summon Orpheus, whose attacks deal 280% of ATK as Arts damage. If there are allied operators under 50% HP in range, attacks instead restore their HP equal to 60% of ATK. Active Effect: Swaps to .",
+    "description": "Passive Effect: <Substitute> will summon Orpheus, whose attacks deal 280% of ATK as Arts damage. If there are allied operators under 50% HP in range, attacks instead restore their HP equal to 60% of ATK.\nActive Effect: Swaps to <Substitute>.",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -7250,7 +7250,7 @@
   {
     "id": "high-speed-resonating-troubleshooter",
     "name": "High-speed Resonating Troubleshooter",
-    "description": "Passive Effect: When a trap is triggered, deals 350% ATK as Arts damage to all enemies in range and Slows them for 5 seconds. After a delay, trigger other Resonators within range Active Effect: Immediately gain 1 trap",
+    "description": "Passive Effect: When a trap is triggered, deals 350% ATK as Arts damage to all enemies in range and Slows them for 5 seconds. After a delay, trigger other Resonators within range\nActive Effect: Immediately gain 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -7369,7 +7369,7 @@
   {
     "id": "homeward-bound",
     "name": "Homeward Bound",
-    "description": "Passive Effect: If there are 2 or more friendly units within Talent 1's range, Vina's SP recovery +0.5/s Upon automatic activation: Attack Range +1, ATK +180%, attack target count +1",
+    "description": "Passive Effect: If there are 2 or more friendly units within Talent 1's range, Vina's SP recovery +0.5/s\nUpon automatic activation: Attack Range +1, ATK +180%, attack target count +1",
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
@@ -7658,7 +7658,7 @@
   {
     "id": "in-downpour-grace",
     "name": "In Downpour, Grace",
-    "description": "Restore HP equal to 260% ATK to 3 allies within range; Charged effect: Remove negative statuses from targets",
+    "description": "Restore HP equal to 260% ATK to 3 allies within range;\nCharged effect: Remove negative statuses from targets",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -8066,8 +8066,8 @@
   {
     "id": "lament-of-the-apathetic",
     "name": "Lament of the Apathetic",
-    "description": "Passive Effect: Drone +1 ATK +35%, releases Drones to lock and attack non-mobile enemies across the entire battlefield, searching for a new target if the enemy moves or is defeated",
-    "extra-description": "Active Effect: Can switch between the default state and the following state:",
+    "description": "Passive Effect: Drone +1\nActive Effect: Can switch between the default state and the following state:\nATK +35%, releases Drones to lock and attack non-mobile enemies across the entire battlefield, searching for a new target if the enemy moves or is defeated",
+    "extra-description": "",
     "type": "automatic",
     "activation": "manual",
     "range-extension": "",
@@ -8134,7 +8134,7 @@
   {
     "id": "last-word",
     "name": "Last Word",
-    "description": "The next attack deals an additional instance of Arts damage equal to 200% ATK Charged effect: The next attack deals 200% damage and Stuns the target for 5 seconds",
+    "description": "The next attack deals an additional instance of Arts damage equal to 200% ATK\nCharged effect: The next attack deals 200% damage and Stuns the target for 5 seconds",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -8151,7 +8151,7 @@
   {
     "id": "launching-clip",
     "name": "Launching \"Clip\"",
-    "description": "Passive: When a trap is triggered, deals 380% ATK as Physical damage and pushes the target away greatly Active: Immediately gets 1 trap",
+    "description": "Passive: When a trap is triggered, deals 380% ATK as Physical damage and pushes the target away greatly\nActive: Immediately gets 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -8627,7 +8627,7 @@
   {
     "id": "mark-of-gluttony",
     "name": "Mark of Gluttony",
-    "description": "Attack Range expands and ATK gradually increases up to +280% Charged effect: Every attack increases the damage taken by the target from Operator by 20% (stacks up to 5 times), lasting until the end of the skill",
+    "description": "Attack Range expands and ATK gradually increases up to +280%\nCharged effect: Every attack increases the damage taken by the target from Operator by 20% (stacks up to 5 times), lasting until the end of the skill",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -8865,7 +8865,7 @@
   {
     "id": "mirage-mine",
     "name": "Mirage Mine",
-    "description": "When switching to a , immediately deals 400% of ATK as Physical damage to the attacker of the Holographic Mirage as well as the enemies around them",
+    "description": "When switching to a <Substitute>, immediately deals 400% of ATK as Physical damage to the attacker of the Holographic Mirage as well as the enemies around them",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -8916,7 +8916,7 @@
   {
     "id": "monitor",
     "name": "Monitor",
-    "description": "Stops attacking and recovers 20 DP over the skill duration. While this skill is active, Locks up to 4 nearby enemies. Locked enemies have -60% Movement Speed, -35% DEF, and lose Invisibility",
+    "description": "Stops attacking and recovers 20 DP over the skill duration. While this skill is active, Locks up to 4 nearby enemies.\nLocked enemies have -60% Movement Speed, -35% DEF, and lose Invisibility",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -9052,7 +9052,7 @@
   {
     "id": "never-surrender",
     "name": "Never Surrender",
-    "description": "Passive Effect: Whenever a high ground tile triggers Talent 1's effect, gains 1 SP Automatic Effect: Attack Range increases, ATK +90%, and DEF +60%",
+    "description": "Passive Effect: Whenever a high ground tile triggers Talent 1's effect, gains 1 SP\nAutomatic Effect: Attack Range increases, ATK +90%, and DEF +60%",
     "extra-description": "Upon the second activation of this skill and afterwards, this skill has unlimited duration, and its bonuses are double the base amount",
     "type": "automatic",
     "activation": "auto",
@@ -9103,7 +9103,7 @@
   {
     "id": "night-phantom",
     "name": "Night Phantom",
-    "description": "Applies the Operator effect to up to 5 enemies within range: Decreases the Movement Speed of affected enemies by -60% for 10 seconds, and makes them suffer True damage proportional to the distance they move during this effect",
+    "description": "Applies the Operator effect to up to 5 enemies within range:\nDecreases the Movement Speed of affected enemies by -60% for 10 seconds, and makes them suffer True damage proportional to the distance they move during this effect",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -9137,7 +9137,7 @@
   {
     "id": "night-scouring-gleam",
     "name": "Night-scouring Gleam",
-    "description": "Passive Effect: Deployment does not consume deployment slots. After deployment, ATK +160% and gain 4 Shields. After the skill duration, automatically retreat and extend Redeployment Time by 25%. If the previously deployed Operator is from Kazimierz, the Redeployment Time will not be extended",
+    "description": "Passive Effect: Deployment does not consume deployment slots.\nAfter deployment, ATK +160% and gain 4 Shields. After the skill duration, automatically retreat and extend Redeployment Time by 25%. If the previously deployed Operator is from Kazimierz, the Redeployment Time will not be extended",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -9307,7 +9307,7 @@
   {
     "id": "omniscient-tactics",
     "name": "Omniscient Tactics",
-    "description": "Immediately nullifies the Invisibility of enemies around for 10s and switches to a Gains +300 ASPD and Invisibility over the skill duration",
+    "description": "Immediately nullifies the Invisibility of enemies around for 10s and switches to a <Substitute>\nGains +300 ASPD and Invisibility over the skill duration",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -9392,7 +9392,7 @@
   {
     "id": "optical-interference",
     "name": "Optical Interference",
-    "description": "Passive Effect: When a trap is triggered, Slows all surrounding targets and reduces the hit rate of Physical and Arts attacks by 40%, lasting for 10s Active Effect: Immediately gains 1 trap",
+    "description": "Passive Effect: When a trap is triggered, Slows all surrounding targets and reduces the hit rate of Physical and Arts attacks by 40%, lasting for 10s\nActive Effect: Immediately gains 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -9477,7 +9477,7 @@
   {
     "id": "origami-art-twin-shadows",
     "name": "Origami Art - Twin Shadows",
-    "description": "Immediately sacrifices 50% of this unit's current HP, gaining +120% ATK and summoning a on a surrounding melee tile to assist in combat",
+    "description": "Immediately sacrifices 50% of this unit's current HP, gaining +120% ATK and summoning a <Substitute> on a surrounding melee tile to assist in combat",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -9834,7 +9834,7 @@
   {
     "id": "periodic-waveform",
     "name": "Periodic Waveform",
-    "description": "Passive: Summons may be deployed on Melee tiles Active: Operator and her summons gain DEF +80% and a Barrier equal to 100% of Max HP until this skill ends Immediately gain 1 summon when the skill is activated",
+    "description": "Passive: Summons may be deployed on Melee tiles\nActive: Operator and her summons gain DEF +80% and a Barrier equal to 100% of Max HP until this skill ends\nImmediately gain 1 summon when the skill is activated",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -9987,7 +9987,7 @@
   {
     "id": "power-play",
     "name": "Power Play",
-    "description": "Passive Effect: When a stone is triggered, target enemy is Slowed and receives 135% of Operator's ATK as Arts damage every second for 6.5s Active Effect: Gain 2 stones",
+    "description": "Passive Effect: When a stone is triggered, target enemy is Slowed and receives 135% of Operator's ATK as Arts damage every second for 6.5s\nActive Effect: Gain 2 stones",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -10386,7 +10386,7 @@
   {
     "id": "prototype-of-feist-s-metal-crab",
     "name": "Prototype of Feist's Metal Crab",
-    "description": "When this skill is equipped: Device can be attacked by allied Operators, but does not take damage. Can deal area Physical damage with its skill, but loses HP When activated, immediately gain a device, ATK +55%, ASPD +55",
+    "description": "When this skill is equipped: Device can be attacked by allied Operators, but does not take damage. Can deal area Physical damage with its skill, but loses HP\nWhen activated, immediately gain a device, ATK +55%, ASPD +55",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -10420,7 +10420,7 @@
   {
     "id": "precis",
     "name": "Précis",
-    "description": "Passive Effect: When using this skill, the Redeployment Time of \"Typewriter\" is reduced to 50% Active Effect: Immediately attacks 3 times in front of this unit, with each attack dealing 230% ATK as Physical damage",
+    "description": "Passive Effect: When using this skill, the Redeployment Time of \"Typewriter\" is reduced to 50%\nActive Effect: Immediately attacks 3 times in front of this unit, with each attack dealing 230% ATK as Physical damage",
     "extra-description": "Can store 2 charges",
     "type": "automatic",
     "activation": "manual",
@@ -10641,7 +10641,7 @@
   {
     "id": "quicksand-generation",
     "name": "Quicksand Generation",
-    "description": "Passive Effect: When a trap is triggered, deals 300% ATK as Physical damage to all nearby enemies and Binds them for 3.5 seconds. If the trap hits only 1 target, Binds them for 6 seconds instead Active Effect: Immediately gain 1 trap",
+    "description": "Passive Effect: When a trap is triggered, deals 300% ATK as Physical damage to all nearby enemies and Binds them for 3.5 seconds. If the trap hits only 1 target, Binds them for 6 seconds instead\nActive Effect: Immediately gain 1 trap",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -11100,7 +11100,7 @@
   {
     "id": "ring-of-fins",
     "name": "Ring of Fins",
-    "description": "Passive: Summons may be deployed on Melee tiles and will continuously fire bullets forward Active: Operator and her summons gain ATK +80%, and summons' attacks will fire 2 additional bullets and bullets' range expands to 2 additional tiles forward Immediately gain 1 summon when the skill is activated",
+    "description": "Passive: Summons may be deployed on Melee tiles and will continuously fire bullets forward\nActive: Operator and her summons gain ATK +80%, and summons' attacks will fire 2 additional bullets and bullets' range expands to 2 additional tiles forward\nImmediately gain 1 summon when the skill is activated",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -11219,7 +11219,7 @@
   {
     "id": "roosting-grounds",
     "name": "Roosting Grounds",
-    "description": "When this skill is equipped, the device can build and upgrade a special high ground device to deploy Ranged Operators and provide them with a buff +160% ATK, +160% DEF; the little engineer's device restores double SP and HP to the special high ground.",
+    "description": "When this skill is equipped, the device can build and upgrade a special high ground device to deploy Ranged Operators and provide them with a buff\n+160% ATK, +160% DEF; the little engineer's device restores double SP and HP to the special high ground.",
     "extra-description": "Gains 1 Device on skill activation",
     "type": "automatic",
     "activation": "manual",
@@ -11253,7 +11253,7 @@
   {
     "id": "rules-of-survival",
     "name": "Rules of Survival",
-    "description": "Can switch between the original state and the following state: Range reduces; DEF +100%; Restores HP by 6% of Max HP per second",
+    "description": "Can switch between the original state and the following state:\nRange reduces; DEF +100%; Restores HP by 6% of Max HP per second",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -11406,7 +11406,7 @@
   {
     "id": "sand-fetters",
     "name": "Sand Fetters",
-    "description": "Attack Interval reduces significantly and every attack inflicts Slow for 0.3 seconds Charged effect: ATK +20% and instead of slowing, Binds targets for 0.6 seconds",
+    "description": "Attack Interval reduces significantly and every attack inflicts Slow for 0.3 seconds\nCharged effect: ATK +20% and instead of slowing, Binds targets for 0.6 seconds",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -11423,7 +11423,7 @@
   {
     "id": "sandstorm-guardian",
     "name": "Sandstorm Guardian",
-    "description": "ATK +60%, DEF +100% Charged effect: Trait effect remains active during the skill",
+    "description": "ATK +60%, DEF +100%\nCharged effect: Trait effect remains active during the skill",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -11474,7 +11474,7 @@
   {
     "id": "saturated-vengeance",
     "name": "Saturated Vengeance",
-    "description": "ATK +35%, Attack Interval is shortened, and attacks strike 3 enemies at once. Overload: Attacks strike 4 in a row with 80% ATK, and randomly attack targets within attack range.",
+    "description": "ATK +35%, Attack Interval is shortened, and attacks strike 3 enemies at once.\nOverload: Attacks strike 4 in a row with 80% ATK, and randomly attack targets within attack range.",
     "extra-description": "Skill can be manually deactivated",
     "type": "automatic",
     "activation": "manual",
@@ -11491,7 +11491,7 @@
   {
     "id": "saturation-burst",
     "name": "Saturation Burst",
-    "description": "Attack Range +1, Attack Interval increases, ATK +310%, DEF +80%, Mobile Riot Shield gains DEF +170% When the Mobile Riot Shield is deployed, immediately fires a shell forward that explodes upon reaching a target or its max distance, dealing 250% of ATK as Physical damage to all enemies in an area and stunning them for 6 seconds",
+    "description": "Attack Range +1, Attack Interval increases, ATK +310%, DEF +80%, Mobile Riot Shield gains DEF +170%\nWhen the Mobile Riot Shield is deployed, immediately fires a shell forward that explodes upon reaching a target or its max distance, dealing 250% of ATK as Physical damage to all enemies in an area and stunning them for 6 seconds",
     "extra-description": "Skill activation grants 20 Ammo, and the skill ends when all Ammo is used (can be manually deactivated)",
     "type": "automatic",
     "activation": "manual",
@@ -12052,7 +12052,7 @@
   {
     "id": "shock-defense",
     "name": "Shock Defense",
-    "description": "Passive Effect: When a trap is triggered, Stuns all surrounding targets, lasting for 5 seconds Active Effect: Sets up Deployable Shield to increase this unit's DEF by +300%; Attack Range reduces; Attacks deal splash Physical damage to enemies around the target that ignores 800 of their DEF",
+    "description": "Passive Effect: When a trap is triggered, Stuns all surrounding targets, lasting for 5 seconds\nActive Effect: Sets up Deployable Shield to increase this unit's DEF by +300%; Attack Range reduces; Attacks deal splash Physical damage to enemies around the target that ignores 800 of their DEF",
     "extra-description": "Gains 1 trap when this skill ends",
     "type": "offensive",
     "activation": "manual",
@@ -12138,7 +12138,7 @@
     "id": "shuddering-strings",
     "name": "Shuddering Strings",
     "description": "Performs a 5-strike attack, each strike dealing 70% of ATK as Arts damage to ground enemies within Attack Range",
-    "extra-description": "When other Ave Mujica members activate their skill, releases this skill one more time Can store 2 charges",
+    "extra-description": "When other Ave Mujica members activate their skill, releases this skill one more time\nCan store 2 charges",
     "type": "offensive",
     "activation": "manual",
     "range-extension": "",
@@ -12239,7 +12239,7 @@
   {
     "id": "sips-of-wine",
     "name": "Sips of Wine",
-    "description": "Passive: Summons may be deployed on melee tiles Active: Operator and her summons gain +50% ATK and +50 ASPD. The summons deal Arts damage",
+    "description": "Passive: Summons may be deployed on melee tiles\nActive: Operator and her summons gain +50% ATK and +50 ASPD. The summons deal Arts damage",
     "extra-description": "Immediately gain 1 summon when the skill is activated",
     "type": "automatic",
     "activation": "manual",
@@ -12460,7 +12460,7 @@
   {
     "id": "solitary-return",
     "name": "Solitary Return",
-    "description": "The first deployment costs 0 DP, places a Shadow Sentry on the field, and immediately refreshes Redeployment Time After deployment, +160% ATK, immediately retrieves the Shadow Sentry, and deals 200% ATK as Physical damage to up to 6 enemies it passes through; while active, gains 1 DP for each attack on an enemy",
+    "description": "The first deployment costs 0 DP, places a Shadow Sentry on the field, and immediately refreshes Redeployment Time\nAfter deployment, +160% ATK, immediately retrieves the Shadow Sentry, and deals 200% ATK as Physical damage to up to 6 enemies it passes through; while active, gains 1 DP for each attack on an enemy",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -12681,7 +12681,7 @@
   {
     "id": "spread-spores",
     "name": "Spread Spores",
-    "description": "Throws a vial that, upon shattering, releases a cloud of spores for 6 seconds All enemies within the spore cloud are Slowed and silenced, and receive 80% Arts damage every second",
+    "description": "Throws a vial that, upon shattering, releases a cloud of spores for 6 seconds\nAll enemies within the spore cloud are Slowed and silenced, and receive 80% Arts damage every second",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -13123,7 +13123,7 @@
   {
     "id": "summon-familiar",
     "name": "Summon Familiar",
-    "description": "After Chanting for 11s, consumes 35 Mana to create a familiar to attack; ATK +100%, attacks Slow all targets for 0.5s Skill can be activated again to upgrade the familiar; attack range +1, ASPD +60, attacks Stun the main target for 0.5s",
+    "description": "After Chanting for 11s, consumes 35 Mana to create a familiar to attack; ATK +100%, attacks Slow all targets for 0.5s\nSkill can be activated again to upgrade the familiar; attack range +1, ASPD +60, attacks Stun the main target for 0.5s",
     "extra-description": "Unlimited duration. Skill can be manually deactivated during first activation",
     "type": "automatic",
     "activation": "auto",
@@ -13398,7 +13398,7 @@
   {
     "id": "sweeping-stance",
     "name": "Sweeping Stance",
-    "description": "Can switch between the default state and the following state: DEF -20%, Attack Range reduces, ATK +80%, Block +1, attacks all blocked enemies, and restores 7% Max HP per second",
+    "description": "Can switch between the default state and the following state:\nDEF -20%, Attack Range reduces, ATK +80%, Block +1, attacks all blocked enemies, and restores 7% Max HP per second",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -13720,7 +13720,7 @@
   {
     "id": "technology-and-traditional-rituals",
     "name": "Technology and Traditional Rituals",
-    "description": "Drone +1; releases Drone to attack enemies Overload: Stops attacking; ATK +50% and ASPD +65",
+    "description": "Drone +1; releases Drone to attack enemies\nOverload: Stops attacking; ATK +50% and ASPD +65",
     "extra-description": "The Drone locks onto an enemy until the enemy is defeated or until the skill is over, then returns to the Operator. If the locked enemy leaves the user's attack range, immediately triggers Overload",
     "type": "automatic",
     "activation": "manual",
@@ -13771,7 +13771,7 @@
   {
     "id": "tempest-command",
     "name": "Tempest Command",
-    "description": "Each attack deals 240% ATK as Physical splash damage Overload: Each attack deals 60% ATK as extra splash Arts damage. If cancelled manually, fire all remaining bullets, and lose 60% of Max HP",
+    "description": "Each attack deals 240% ATK as Physical splash damage\nOverload: Each attack deals 60% ATK as extra splash Arts damage. If cancelled manually, fire all remaining bullets, and lose 60% of Max HP",
     "extra-description": "Skill has 10 ammo and can be manually deactivated",
     "type": "automatic",
     "activation": "manual",
@@ -13857,7 +13857,7 @@
     "id": "the-essence-of-chaos",
     "name": "The Essence of Chaos",
     "description": "Upon activation, stops attacking for 3 seconds, recalls all \"Repeaters\" and refreshes their deployment cooldown; Attack interval is significantly reduced, ATK +145%, attacks deal 200% of ATK as Arts damage and Slow targets for 0.4 seconds; If an attack passes through a \"Repeater\", it deals an additional 30% of ATK as Arts damage and extends the Slow duration by 0.4 seconds",
-    "extra-description": "Skill grants 2 additional \"Repeaters\" that can be deployed during the skill's duration; \"Repeaters\" will not retreat during the skill, and retreat automatically when the skill ends Skill activation grants 20 ammo and the skill ends when all ammo is used (Can manually deactivate skill)",
+    "extra-description": "Skill grants 2 additional \"Repeaters\" that can be deployed during the skill's duration; \"Repeaters\" will not retreat during the skill, and retreat automatically when the skill ends\nSkill activation grants 20 ammo and the skill ends when all ammo is used (Can manually deactivate skill)",
     "type": "automatic",
     "activation": "manual",
     "range-extension": "",
@@ -14094,7 +14094,7 @@
   {
     "id": "thorns",
     "name": "Thorns",
-    "description": "DEF +30% Deals 100% of ATK as Physical damage to targets that attack Operator",
+    "description": "DEF +30%\nDeals 100% of ATK as Physical damage to targets that attack Operator",
     "extra-description": "",
     "type": "",
     "activation": "passive",
@@ -14213,7 +14213,7 @@
   {
     "id": "to-remain-oneself",
     "name": "To Remain Oneself",
-    "description": "Passive: Summons may be deployed on melee tiles. If there are other summons within their attack range, combines them into a Higher form Active: Operator and her summons gain +100% ATK and +100% DEF. Each summon deals 20% of Operator's ATK as Arts damage to enemies in the four adjacent tiles every 0.5 seconds",
+    "description": "Passive: Summons may be deployed on melee tiles. If there are other summons within their attack range, combines them into a Higher form\nActive: Operator and her summons gain +100% ATK and +100% DEF. Each summon deals 20% of Operator's ATK as Arts damage to enemies in the four adjacent tiles every 0.5 seconds",
     "extra-description": "After the skill ends, gain 1 summon",
     "type": "automatic",
     "activation": "manual",
@@ -14230,7 +14230,7 @@
   {
     "id": "today-s-host",
     "name": "Today's Host",
-    "description": "Passive Effect: becomes more likely to be attacked Max HP +70%, DEF +70%; every time Operator is attacked, deals 50% of Operator's ATK as Burn to the attacker",
+    "description": "Passive Effect: becomes more likely to be attacked\nMax HP +70%, DEF +70%; every time Operator is attacked, deals 50% of Operator's ATK as Burn to the attacker",
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
@@ -14417,7 +14417,7 @@
   {
     "id": "trap-deployment",
     "name": "Trap Deployment",
-    "description": "Passive Effect: When a Welcome Mat is triggered, deals 350% ATK as Physical damage and Stuns the targets for 1.5 second(s) Active Effect: Immediately gets 1 Welcome Mat",
+    "description": "Passive Effect: When a Welcome Mat is triggered, deals 350% ATK as Physical damage and Stuns the targets for 1.5 second(s)\nActive Effect: Immediately gets 1 Welcome Mat",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -14808,7 +14808,7 @@
   {
     "id": "unstable-plasma",
     "name": "Unstable Plasma",
-    "description": "Operator and a random ally within range obtain the following status: ATK +90%; Loses 3% of Max HP per second, lasting for 15 seconds",
+    "description": "Operator and a random ally within range obtain the following status:\nATK +90%; Loses 3% of Max HP per second, lasting for 15 seconds",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -14876,7 +14876,7 @@
   {
     "id": "ursus-s-roar",
     "name": "Ursus's Roar",
-    "description": "Gradually gains 12 DP over the skill duration All Vanguard Operators' ATK and DEF +60%; Gains 1 extra DP when killing an enemy",
+    "description": "Gradually gains 12 DP over the skill duration\nAll Vanguard Operators' ATK and DEF +60%; Gains 1 extra DP when killing an enemy",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -15080,7 +15080,7 @@
   {
     "id": "wall-of-stars",
     "name": "Wall of Stars",
-    "description": "Passive Effect: When a stone is triggered, deals 580% ATK as Arts damage to all enemies within 3 tiles, but only in directions parallel to any links said stone has, and reduces their Movement Speed by 50% for 6s Active Effect: Gain 2 stones",
+    "description": "Passive Effect: When a stone is triggered, deals 580% ATK as Arts damage to all enemies within 3 tiles, but only in directions parallel to any links said stone has, and reduces their Movement Speed by 50% for 6s\nActive Effect: Gain 2 stones",
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
@@ -15318,7 +15318,7 @@
   {
     "id": "whirling-blade",
     "name": "Whirling Blade",
-    "description": "Can switch between the default state and the following state: Attack Range -1, boomerang projectiles deal 190% ATK as Physical damage, and repeatedly bounce between enemies (up to 3 bounces)",
+    "description": "Can switch between the default state and the following state:\nAttack Range -1, boomerang projectiles deal 190% ATK as Physical damage, and repeatedly bounce between enemies (up to 3 bounces)",
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
@@ -15420,7 +15420,7 @@
   {
     "id": "willing-burden",
     "name": "Willing Burden",
-    "description": "ASPD +80; Releases Drone to attack enemies Overload: Trait Max drone damage increased to 2x, ATK +50%; When the skill ends, Stunned for the same duration as Overload",
+    "description": "ASPD +80; Releases Drone to attack enemies\nOverload: Trait Max drone damage increased to 2x, ATK +50%; When the skill ends, Stunned for the same duration as Overload",
     "extra-description": "The Drone locks onto an enemy until the enemy is defeated or until the skill is over, then returns to the Operator. Can manually deactivate skill at will.",
     "type": "automatic",
     "activation": "manual",
