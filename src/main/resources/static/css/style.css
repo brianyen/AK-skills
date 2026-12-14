@@ -24,13 +24,18 @@ body {
 #answer-popup {
     text-align: center;
     position: absolute;
-    top: 20%;
+    top: 0;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translateX(-50%) translateY(-100%);
+    transition: transform 0.75s ease;
     border: 3px solid rgba(165, 88, 163, 0.1);
     background-color: #111111;
     padding: 15px;
     z-index: 2;
+}
+#answer-popup.show {
+    display: block;
+    transform: translateX(-50%) translateY(20%);
 }
 #answer-options-filter {
     font-family: "Lucida Console", monospace; 
@@ -92,7 +97,7 @@ body {
     border: 3px solid rgba(165, 88, 163, 0.1);
     padding: 10px;
     background-color: #111111;
-    margin: 3px;
+    margin-bottom: 10px;
     max-width: 50%;
     width: fit-content;
     margin-inline: auto;
@@ -123,8 +128,17 @@ body {
     outline: 3px solid #333333;
     padding: 5px;
 }
+.glow-green {
+    box-shadow: 0 0 15px 5px rgb(83, 235, 44);
+}
+.glow-red {
+    box-shadow: 0 0 15px 5px rgb(201, 28, 28);
+}
 .hidden {
     display: none !important; 
+}
+.invisible {
+    visibility: hidden;
 }
 .options-dropdown {
     appearance: none;

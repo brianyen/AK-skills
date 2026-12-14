@@ -1,3 +1,5 @@
+
+let answerDisplayEl = document.getElementById("answer-display");
 let answerOptionsToggleEl = document.getElementById("answer-options-toggle");
 let answerOptionsDropdownEl = document.getElementById("answer-options-dropdown");
 let answerOptionsSelectEl = document.getElementById("answer-options-select");
@@ -87,7 +89,6 @@ function loadCharacters() {
             option.setAttribute("value", char["id"]);
             option.textContent = char["name"];
             option.addEventListener("click", (e) => {
-                console.log(e.target.getAttribute("value"));
                 submitAnswer(e.target.getAttribute("value"));
                 answerOptionsSelectEl.classList.add("hidden");
                 answerOptionsFilterEl.textContent = "";
@@ -220,7 +221,8 @@ function submitAnswer(id) {
         return response.json();
     })
     .then(data => {
-        answerPopupEl.classList.remove("hidden");
+        answerPopupEl.classList.remove("invisible");
+        answerPopupEl.classList.add("show");
         console.log(data);
         if (data["portraitUrls"].length < 1) {
             throw new Error("Received no correct answers from server")
@@ -241,22 +243,30 @@ function handleCorrectAnswer(data) {
     score++;
     scoreDisplayEl.innerHTML = "Current Score: " + score;
     answerUp = true;
+    answerPopupEl.classList.add("glow-green");
 
     setTimeout(() => {
-        answerPopupEl.classList.add("hidden");
         requestQuestion();
         answerUp = false;
-    }, 3000);
+        answerPopupEl.classList.remove("show");
+        setTimeout(() => {
+            answerPopupEl.classList.add("invisible");
+            answerPopupEl.classList.remove("glow-green");
+        }, 750)
+    }, 2250);
 }
 
 function handleIncorrectAnswer(data) {
     // make a nice animation later, make it red
     // also later make it so this has a button where you can hide it i guess
-    console.log("final score: " + score);
+    answerPopupEl.classList.add("glow-red");
+    answerDisplayEl.classList.add("hidden");
 
     for (let el of document.getElementsByClassName("play-button")) {
         el.classList.remove("hidden");
     }
+
+    scoreDisplayEl.innerHTML = "Final Score: " + score;
 }
 
 function hideAnswerPopup(askQuestion) {
