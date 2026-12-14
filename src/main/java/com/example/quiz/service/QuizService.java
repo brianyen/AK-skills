@@ -73,10 +73,13 @@ public class QuizService {
         boolean correct = false;
 
         for (GameCharacter c : matches) {
-            portraits.add(imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
-            names.add(c.getName());
             if (c.getId().equals(characterId)) {
+                names.add(0, c.getName());
+                portraits.add(0, imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
                 correct = true;
+            } else {
+                names.add(c.getName());
+                portraits.add(imageUrls.url("portraits/" + c.getPortrait() + ".webp"));
             }
         }
         return new AnswerResult(correct, portraits, names);
