@@ -61,7 +61,7 @@ answerOptionsFilterEl.addEventListener("input", (e) => {
     answerOptionsFilterEl.focus();
     toMatch = answerOptionsFilterEl.value.toUpperCase();
     for (let option of answerOptionsSelectEl.getElementsByClassName("options-item")) {
-        if (option.innerHTML.toUpperCase().startsWith(toMatch)) {
+        if (normalizeName(option.innerHTML).startsWith(normalizeName(toMatch))) {
             option.classList.remove("hidden");
         } else {
             option.classList.add("hidden");
@@ -74,6 +74,15 @@ answerOptionsFilterEl.addEventListener("input", (e) => {
         answerOptionsSelectEl.classList.remove("hidden");
     }
 })
+
+function normalizeName(name) {
+    return name.normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[łŁ]/g, "l")
+        .replace(/[øØ]/g, "o")
+        .replace(/[æÆ]/g, "ae")
+        .toUpperCase();
+}
 
 function loadCharacters() {
     fetch("/api/characters")
@@ -207,7 +216,7 @@ function displayDescription(description) {
     questionDescriptionNumbersSpCostEl.innerHTML = (spCost != null && spCost >= 0) ? spCost + " SP cost" : "--";
 
     let duration = description["duration"];
-    questionDescriptionNumbersDurationEl.innerHTML = (spCost != null && spCost >= 0) ? spCost + " seconds" : "--";
+    questionDescriptionNumbersDurationEl.innerHTML = (duration != null && duration >= 0) ? duration + " seconds" : "--";
 
     questionIconDisplayEl.src = "";
 }
@@ -286,7 +295,8 @@ function handleIncorrectAnswer(data) {
         }, 750)
     }, 2250);
 
-    scoreDisplayEl.innerHTML = "Final Score: " + score;
+    let type = 
+    scoreDisplayEl.innerHTML = `Final Score: ${score} ${mode}`;
 }
 
 function hideAnswerPopup(askQuestion) {
