@@ -241,25 +241,34 @@ function submitAnswer(id) {
         return response.json();
     })
     .then(data => {
-        answerPopupEl.classList.remove("invisible");
-        answerPopupEl.classList.add("show");
         console.log(data);
         if (data["portraitUrls"].length < 1) {
             throw new Error("Received no correct answers from server")
         }
-        answerPortraitEl.src = data["portraitUrls"][0];
+
         answerOperatorNameEl.innerHTML = data["names"][0];
-        if (data["correct"]) {
-            handleCorrectAnswer(data);
+        answerPortraitEl.src = data["portraitUrls"][0];
+
+        if (answerPortraitEl.complete) {
+            imageCallback();
         } else {
-            handleIncorrectAnswer(data);
+            answerPortraitEl.addEventListener("load", () => {imageCallback(data)});
+            answerPortraitEl.addEventListener("error", () => {console.log("An error occurred loading the image")});
         }
     })
 }
 
+function imageCallback(data) {
+    answerPopupEl.classList.remove("invisible");
+    answerPopupEl.classList.add("show");
+    if (data["correct"]) {
+        handleCorrectAnswer(data);
+    } else {
+        handleIncorrectAnswer(data);
+    }
+}
+
 function handleCorrectAnswer(data) {
-    // make a nice animation later, make it green
-    // also later make it so this has a button where you can hide it i guess
     score++;
     scoreDisplayEl.innerHTML = "Current Score: " + score;
     answerUp = true;
