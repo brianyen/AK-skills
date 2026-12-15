@@ -202,11 +202,34 @@ function displayDescription(description) {
             break;
     }
 
-    if (description["rangeExtension"].at(-1) === "/") {
+    questionDescriptionRangeEl.replaceChildren();
+    questionDescriptionRangeEl.innerHTML = "";
+    if (description["rangeExtension"] === "") {
         questionDescriptionRangeEl.display = "none";
     } else {
         questionDescriptionRangeEl.display = "block";
-        questionDescriptionRangeEl.innerHTML = "placeholder for img"
+        let rows = description["rangeExtension"].split("\n");
+        for (let row of rows) {
+            let r = document.createElement("div");
+            r.className = "range-extension-row";
+            for (let char of row) {
+                let cell = document.createElement("div");
+                cell.className = "range-extension-cell";
+                switch (char) {
+                    case "p":
+                        cell.classList.add("range-empty-cell");
+                        break;
+                    case "s":
+                        cell.classList.add("range-self-cell");
+                        break;
+                    case "r":
+                        cell.classList.add("range-cell");
+                }
+                r.appendChild(cell);
+            }
+            questionDescriptionRangeEl.appendChild(r);
+        }
+        console.log(`rows: ${rows}`)
     }
 
     let initSp = description["initialSp"];

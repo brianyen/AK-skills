@@ -108,7 +108,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       5,
       15,
@@ -176,7 +176,7 @@
     "extra-description": "Starting with the 2nd use, attack range +2, attacks hit 3 times, and duration increased to 25s",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       18,
       25,
@@ -261,7 +261,7 @@
     "extra-description": "Skill activation grants 32 ammo (each attack consumes 2 ammo) and the skill ends when all ammo is used (Can manually deactivate skill)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppprp\npprrp\npsrrp\npprrp\nppprp",
     "attributes": [
       30,
       55,
@@ -278,7 +278,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrp\nrrrrr\nrsrrr\nrrrrr\nrrrrp",
     "attributes": [
       40,
       60,
@@ -397,7 +397,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       30,
       40,
@@ -482,7 +482,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       55,
       80,
@@ -550,7 +550,7 @@
     "extra-description": "If an enemy is defeated while skill is active, gain 10 SP when skill ends",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrp\nsrrrr\nrrrrp",
     "attributes": [
       20,
       30,
@@ -635,7 +635,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       20,
       40,
@@ -703,7 +703,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrppp\nprrrrpp\npsrrrrp\nprrrrpp\nprrrppp",
     "attributes": [
       48,
       60,
@@ -856,7 +856,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       6,
@@ -924,7 +924,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       25,
       50,
@@ -941,7 +941,7 @@
     "extra-description": "Can store 3 charges; immediately uses one charge after deployment",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrr\nsprrr\npprrr",
     "attributes": [
       17,
       20,
@@ -958,7 +958,7 @@
     "extra-description": "Can store 3 charge(s)",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       10,
       10,
@@ -1009,7 +1009,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prppp\nprrpp\npsrrp\nprrpp\nprppp",
     "attributes": [
       21,
       36,
@@ -1026,7 +1026,7 @@
     "extra-description": "Skill activation grants 20 ammo, skill ends when manually deactivated or stones are depleted, any ammo remaining is refunded as stones",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrr\nrrrrr\nsrrrr\nrrrrr\nrrrrr",
     "attributes": [
       38,
       50,
@@ -1077,7 +1077,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       16,
       30,
@@ -1111,7 +1111,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrpp\npsrrrp\npprrpp",
     "attributes": [
       14,
       22,
@@ -1145,7 +1145,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\npprpp\nrrsrr\npprpp\npprpp",
     "attributes": [
       0,
       8,
@@ -1281,7 +1281,7 @@
     "extra-description": "Cannot use normal attacks while skill is inactive",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrpp\nrrrrp\nrsrrr\nrrrrp\nrrrpp",
     "attributes": [
       10,
       25,
@@ -1332,7 +1332,7 @@
     "extra-description": "Unlimited duration",
     "type": "offensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "rpppp\nrrppp\nsrrrr\nrrppp\nrpppp",
     "attributes": [
       0,
       16,
@@ -1485,7 +1485,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       24,
       32,
@@ -1519,7 +1519,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrr",
     "attributes": [
       27,
       40,
@@ -1866,7 +1866,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrrp\npsrrrp\npprrrp",
     "attributes": [
       10,
       15,
@@ -1900,7 +1900,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       null,
       null,
@@ -1985,7 +1985,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       15,
       26,
@@ -2002,7 +2002,7 @@
     "extra-description": "Can store up to 3 charges",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       5,
       7,
@@ -2036,7 +2036,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prppp\nprrpp\npsrrp\nprrpp\nprppp",
     "attributes": [
       25,
       40,
@@ -2053,7 +2053,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       35,
       45,
@@ -2104,7 +2104,7 @@
     "extra-description": "The Barrier can stack up to 2x Max HP, and lasts for 15s",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       10,
       25,
@@ -2138,7 +2138,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       15,
       25,
@@ -2172,7 +2172,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       23,
       36,
@@ -2189,7 +2189,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\npsrrp\nprrrp",
     "attributes": [
       25,
       35,
@@ -2240,7 +2240,7 @@
     "extra-description": "Heals will use a special attack interval",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       20,
       25,
@@ -2274,7 +2274,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       0,
       25,
@@ -2376,7 +2376,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppprppp\npprrrpp\nprrrrrp\nrrrsrrr\nprrrrrp\npprrrpp\nppprppp",
     "attributes": [
       70,
       80,
@@ -2393,7 +2393,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       53,
       60,
@@ -2478,7 +2478,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       0,
       20,
@@ -2495,7 +2495,7 @@
     "extra-description": "On first skill activation, swaps the DP Cost of the Operator with the highest Cost (Prioritizes Guard/Caster/Sniper Operator) with the lowest in the Deployment Waiting Zone.\n\"Eye of the Blizzard\" is deployable while skill is active",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       46,
       55,
@@ -2512,7 +2512,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "psrrrrr",
     "attributes": [
       0,
       9,
@@ -2597,7 +2597,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       7,
       12,
@@ -2614,7 +2614,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       25,
       35,
@@ -2631,7 +2631,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       70,
@@ -2808,7 +2808,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       18,
       25,
@@ -2825,7 +2825,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       20,
       30,
@@ -2842,7 +2842,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       15,
       20,
@@ -2859,7 +2859,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       20,
       20,
@@ -2893,7 +2893,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       0,
       120,
@@ -2927,7 +2927,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\npprpp\nrrsrr\npprpp\npprpp",
     "attributes": [
       10,
       13,
@@ -2944,7 +2944,7 @@
     "extra-description": "Heart Candles are only affected by Operator's attacks",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       22,
       30,
@@ -3063,7 +3063,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       25,
       35,
@@ -3165,7 +3165,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       20,
       40,
@@ -3284,7 +3284,7 @@
     "extra-description": "Can store 5 charges",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       2,
@@ -3335,7 +3335,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       0,
       4,
@@ -3386,7 +3386,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       20,
       30,
@@ -3488,7 +3488,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppprppp\npprrrpp\nprrrrrp\nrrrsrrr\nprrrrrp\npprrrpp\nppprppp",
     "attributes": [
       20,
       30,
@@ -3539,7 +3539,7 @@
     "extra-description": "Can store 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prpppp\nprrppp\nprrrpp\npsrrrp\nprrrpp\nprrppp\nprpppp",
     "attributes": [
       9,
       17,
@@ -3573,7 +3573,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       25,
       30,
@@ -3624,7 +3624,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -3692,7 +3692,7 @@
     "extra-description": "During Fever, Ave Mujica members who receive fatal damage will not retreat until Fever is over",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrpp\nrrrr\nsrrr\nrrrr\nrrpp",
     "attributes": [
       34,
       42,
@@ -3709,7 +3709,7 @@
     "extra-description": "Damage is doubled against aerial enemies",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       5,
       12,
@@ -3777,7 +3777,7 @@
     "extra-description": "Can hold 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       6,
       15,
@@ -3794,7 +3794,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       5,
       16,
@@ -3811,7 +3811,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       36,
       55,
@@ -3845,7 +3845,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       null,
       null,
@@ -3896,7 +3896,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrr\nsrrrr\nrrrrr",
     "attributes": [
       21,
       25,
@@ -3947,7 +3947,7 @@
     "extra-description": "Skill activation grants 16 ammo and the skill ends when all ammo is used (Can manually deactivate skill)",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       12,
       24,
@@ -3964,7 +3964,7 @@
     "extra-description": "Can store 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       20,
       20,
@@ -4032,7 +4032,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       10,
       15,
@@ -4049,7 +4049,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       15,
       30,
@@ -4083,7 +4083,7 @@
     "extra-description": "Can store up to 3 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       0,
       10,
@@ -4256,7 +4256,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\nprsrrp\nprrrrp\nprrrpp",
     "attributes": [
       35,
       45,
@@ -4307,7 +4307,7 @@
     "extra-description": "Operator stops attacking for 10 seconds after using this skill",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       50,
       85,
@@ -4324,7 +4324,7 @@
     "extra-description": "Upon the second activation of this skill and afterwards, this skill has unlimited duration, and its bonuses are twice the base amount",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       0,
       15,
@@ -4341,7 +4341,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prppp\nprrpp\npsrrp\nprrpp\nprppp",
     "attributes": [
       11,
       25,
@@ -4358,7 +4358,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       0,
       15,
@@ -4375,7 +4375,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       0,
       12,
@@ -4409,7 +4409,7 @@
     "extra-description": "The exploded Robotters will be recycled",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       30,
@@ -4460,7 +4460,7 @@
     "extra-description": "Can store 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       15,
@@ -4545,7 +4545,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       15,
       25,
@@ -4579,7 +4579,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrp",
     "attributes": [
       10,
       15,
@@ -4902,7 +4902,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       25,
       40,
@@ -4953,7 +4953,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrrp\nprsrrrp\nprrrrrp",
     "attributes": [
       25,
       45,
@@ -5055,7 +5055,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "ppprpp\nppsrpp\nppprpp",
     "attributes": [
       0,
       30,
@@ -5123,7 +5123,7 @@
     "extra-description": "Can store 2 charge(s)",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -5140,7 +5140,7 @@
     "extra-description": "Activates after taking damage, dodging that instance of Physical or Arts damage",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprsrrp\nprrrpp",
     "attributes": [
       5,
       10,
@@ -5157,7 +5157,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "prrpp\npsrrp\nprrpp",
     "attributes": [
       0,
       0,
@@ -5191,7 +5191,7 @@
     "extra-description": "Skill activation grants 10 ammo, can manually deactivate skill",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrrp\npsrrrrp\nprrrrrp",
     "attributes": [
       20,
       25,
@@ -5208,7 +5208,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       40,
       70,
@@ -5276,7 +5276,7 @@
     "extra-description": "Skill activation grants 10 Ammo skill ends when all ammo is spent (Can manually deactivate skill)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       30,
       42,
@@ -5361,7 +5361,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrr\nrsrrr\nrrrrr",
     "attributes": [
       85,
       100,
@@ -5429,7 +5429,7 @@
     "extra-description": "Can manually deactivate skill (skill can be deactivated at will)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrpp\npsrrp\nprrpp",
     "attributes": [
       12,
       20,
@@ -5565,7 +5565,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "rrr\nsrr\nrrr",
     "attributes": [
       0,
       0,
@@ -5582,7 +5582,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       30,
       45,
@@ -5616,7 +5616,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrp",
     "attributes": [
       5,
       15,
@@ -5871,7 +5871,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       12,
       25,
@@ -6007,7 +6007,7 @@
     "extra-description": "Can store 3 charge(s)",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -6026,7 +6026,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       30,
       40,
@@ -6077,7 +6077,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       60,
@@ -6128,7 +6128,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       15,
       15,
@@ -6179,7 +6179,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       25,
       38,
@@ -6213,7 +6213,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrpp\nrrrrp\nrsrrr\nrrrrp\nrrrpp",
     "attributes": [
       25,
       35,
@@ -6247,7 +6247,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrp\nsrrrr\nrrrrp",
     "attributes": [
       20,
       40,
@@ -6349,7 +6349,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       20,
       26,
@@ -6417,7 +6417,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrp\nrrrrr\nrsrrr\nrrrrr\nrrrrp",
     "attributes": [
       50,
       70,
@@ -6570,7 +6570,7 @@
     "extra-description": "Has a 50% chance to fail, instead Stunning all allied units within range for 5 seconds",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       5,
       12,
@@ -6638,7 +6638,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prppp\nprrpp\npsrrp\nprrpp\nprppp",
     "attributes": [
       7,
       20,
@@ -6655,7 +6655,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       0,
       30,
@@ -6706,7 +6706,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       25,
       40,
@@ -6723,7 +6723,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       8,
       18,
@@ -6961,7 +6961,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       7,
       7,
@@ -7084,7 +7084,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       10,
       24,
@@ -7118,7 +7118,7 @@
     "extra-description": "Can manually deactivate skill (skill can be interrupted at any time)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       37,
       45,
@@ -7220,7 +7220,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       17,
@@ -7254,7 +7254,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "pprpp\npprpp\nrrsrr\npprpp\npprpp",
     "attributes": [
       0,
       12,
@@ -7271,7 +7271,7 @@
     "extra-description": "This unit is Stunned for 5 seconds after the skill duration",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       20,
       35,
@@ -7322,7 +7322,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       5,
       10,
@@ -7356,7 +7356,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\nprsrrp\nprrrrp",
     "attributes": [
       15,
       25,
@@ -7373,7 +7373,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       70,
@@ -7407,7 +7407,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       7,
@@ -7441,7 +7441,7 @@
     "extra-description": "When the Drone's locked-on target is defeated, they will search for a new one; when the skill ends, they return to the Operator",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\nprrrpp\npsrrrp\nprrrpp\nprrppp",
     "attributes": [
       18,
       28,
@@ -7492,7 +7492,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       45,
       60,
@@ -7543,7 +7543,7 @@
     "extra-description": "When an enemy is defeated with this skill, skill activates and sheathes again automatically",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       5,
       8,
@@ -7611,7 +7611,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       70,
       100,
@@ -7747,7 +7747,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       13,
       29,
@@ -7764,7 +7764,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       20,
       50,
@@ -7849,7 +7849,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       70,
       85,
@@ -7917,7 +7917,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       16,
       24,
@@ -7968,7 +7968,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       80,
       110,
@@ -8019,7 +8019,7 @@
     "extra-description": "If an enemy is defeated with this skill, the operator gains Camouflage when the skill ends. The Camouflage lasts until the next time this skill is activated",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srr",
     "attributes": [
       10,
       18,
@@ -8087,7 +8087,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       30,
       40,
@@ -8189,7 +8189,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrrp\nrrrrr\nrsrrr\nrrrrr\nrrrrp",
     "attributes": [
       30,
       40,
@@ -8257,7 +8257,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrp",
     "attributes": [
       5,
       15,
@@ -8274,7 +8274,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       13,
       25,
@@ -8291,7 +8291,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       20,
       33,
@@ -8308,7 +8308,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrrpp\nprrrrrp\nprrsrrp\nprrrrrp\npprrrpp",
     "attributes": [
       30,
       50,
@@ -8325,7 +8325,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       5,
       15,
@@ -8444,7 +8444,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       5,
       8,
@@ -8461,7 +8461,7 @@
     "extra-description": "Can manually deactivate skill (skill can be interrupted at any time)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       10,
       25,
@@ -8529,7 +8529,7 @@
     "extra-description": "Can store 3 charges",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       6,
@@ -8546,7 +8546,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrp",
     "attributes": [
       15,
       20,
@@ -8597,7 +8597,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       0,
       17,
@@ -8631,7 +8631,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       5,
       28,
@@ -8784,7 +8784,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       18,
       20,
@@ -8801,7 +8801,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       0,
       7,
@@ -8903,7 +8903,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrpp",
     "attributes": [
       12,
       18,
@@ -8920,7 +8920,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       16,
       30,
@@ -8937,7 +8937,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       10,
       20,
@@ -8954,7 +8954,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrpp\nrrrrp\nrsrrr\nrrrrp\nrrrpp",
     "attributes": [
       30,
       60,
@@ -8988,7 +8988,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrpp\npsrrrp\npprrpp",
     "attributes": [
       15,
       20,
@@ -9056,7 +9056,7 @@
     "extra-description": "Upon the second activation of this skill and afterwards, this skill has unlimited duration, and its bonuses are double the base amount",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "ppprrp\nppsrrp\nppprrp",
     "attributes": [
       36,
       50,
@@ -9124,7 +9124,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       null,
       null,
@@ -9175,7 +9175,7 @@
     "extra-description": "When the skill ends, the Dominion on the field is reset.",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\nprsrrp\nprrrrp\nprrrpp",
     "attributes": [
       30,
       45,
@@ -9192,7 +9192,7 @@
     "extra-description": "Can store 3 charges. Trait effect will not reset until charges are fully depleted",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppprppp\nppprppp\nppprppp\npppsrrr\nppprppp\nppprppp\nppprppp",
     "attributes": [
       17,
       11,
@@ -9311,7 +9311,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       4,
       5,
@@ -9362,7 +9362,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       20,
       30,
@@ -9379,7 +9379,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       23,
       35,
@@ -9668,7 +9668,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       15,
       30,
@@ -9719,7 +9719,7 @@
     "extra-description": "Skill can be manually deactivated; when skill ends, Operator returns to his original position",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrrrr",
     "attributes": [
       20,
       25,
@@ -9804,7 +9804,7 @@
     "extra-description": "Infinite duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrrrp\npsrrrrp\nprrrrrp",
     "attributes": [
       0,
       50,
@@ -9855,7 +9855,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       0,
       60,
@@ -9889,7 +9889,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       25,
       32,
@@ -9906,7 +9906,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       0,
       2,
@@ -9940,7 +9940,7 @@
     "extra-description": "When the skill ends, all Puppet Dancers respawn on the closest deployable tile to Operator",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       20,
       35,
@@ -10135,7 +10135,7 @@
     "extra-description": "Skill activation grants 30 ammo and the skill ends when all ammo is used (Can manually deactivate the skill)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrpp\npsrrrp\npprrpp",
     "attributes": [
       25,
       35,
@@ -10152,7 +10152,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       0,
       17,
@@ -10203,7 +10203,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppspp",
     "attributes": [
       50,
       70,
@@ -10373,7 +10373,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       10,
       25,
@@ -10407,7 +10407,7 @@
     "extra-description": "Can store 3 charges",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -10424,7 +10424,7 @@
     "extra-description": "Can store 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       9,
       9,
@@ -10441,7 +10441,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       3,
@@ -10492,7 +10492,7 @@
     "extra-description": "From second activation and on, this skill gains +30 ASPD and has unlimited duration",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrpp\nprsrrrp\nprrrrpp",
     "attributes": [
       35,
       45,
@@ -10509,7 +10509,7 @@
     "extra-description": "Loses 3% of Max HP per second; skill activation grants 25 ammo, and whenever an enemy enters the burst effect of Burn gains 2 ammo; skill ends when all ammo is used (Can manually deactivate skill)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nsrrrr\nprrrp\npprpp",
     "attributes": [
       20,
       30,
@@ -10560,7 +10560,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       45,
       55,
@@ -10611,7 +10611,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "srrrr",
     "attributes": [
       5,
       15,
@@ -10849,7 +10849,7 @@
     "extra-description": "",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       5,
       11,
@@ -10866,7 +10866,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       0,
       5,
@@ -10968,7 +10968,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       9,
       20,
@@ -11002,7 +11002,7 @@
     "extra-description": "Skill activation grants 10 ammo; can manually deactivate skill",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrp\nrrrrr\nrsrrr\nrrrrr\nprrp",
     "attributes": [
       28,
       35,
@@ -11053,7 +11053,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppspp",
     "attributes": [
       10,
       30,
@@ -11070,7 +11070,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       20,
       30,
@@ -11138,7 +11138,7 @@
     "extra-description": "Upon receiving lethal damage, skill ends instead of retreating; returns to initial position when skill ends",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       27,
       35,
@@ -11155,7 +11155,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       40,
       70,
@@ -11189,7 +11189,7 @@
     "extra-description": "Skill can be manually deactivated (skill can be interrupted at any time)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       30,
       50,
@@ -11257,7 +11257,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprppp\nppsrpp\npprppp",
     "attributes": [
       0,
       5,
@@ -11376,7 +11376,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       30,
       45,
@@ -11393,7 +11393,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrpp\nrrrrp\nrsrrr\nrrrrp\nrrrpp",
     "attributes": [
       115,
       120,
@@ -11444,7 +11444,7 @@
     "extra-description": "Unlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       8,
@@ -11682,7 +11682,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       25,
       40,
@@ -11750,7 +11750,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       5,
       18,
@@ -11767,7 +11767,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       null,
       null,
@@ -11886,7 +11886,7 @@
     "extra-description": "Can store 2 charges",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\npsrrrp\nprrppp",
     "attributes": [
       6,
       8,
@@ -11903,7 +11903,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "pspprp",
     "attributes": [
       null,
       null,
@@ -12056,7 +12056,7 @@
     "extra-description": "Gains 1 trap when this skill ends",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\npsrrp\nprrrp",
     "attributes": [
       12,
       16,
@@ -12209,7 +12209,7 @@
     "extra-description": "Can store 2 charges",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrpp\nppsrpp\npprrpp",
     "attributes": [
       10,
       12,
@@ -12311,7 +12311,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\npsrrrp\nprrrpp",
     "attributes": [
       5,
       15,
@@ -12379,7 +12379,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       null,
       null,
@@ -12566,7 +12566,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrpp\npsrrp\nprrpp",
     "attributes": [
       10,
       20,
@@ -12770,7 +12770,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       17,
@@ -12855,7 +12855,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       20,
       40,
@@ -12923,7 +12923,7 @@
     "extra-description": "Can only be used 3 times per deployment",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrrp",
     "attributes": [
       15,
       20,
@@ -12940,7 +12940,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       20,
       30,
@@ -12991,7 +12991,7 @@
     "extra-description": "When skill ends or lethal damage is taken, Operator returns to her original position",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       11,
       15,
@@ -13212,7 +13212,7 @@
     "extra-description": "Can store 5 charges",
     "type": "offensive",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrp",
     "attributes": [
       0,
       2,
@@ -13334,7 +13334,7 @@
     "extra-description": "Can store 3 charge(s)",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -13351,7 +13351,7 @@
     "extra-description": "The Drone locks onto an enemy until the enemy is defeated, the Drone self-destructs or until the skill is over, then returns to the Operator\nUnlimited duration",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrppp\nprrrpp\npsrrrp\nprrrpp\nprrppp",
     "attributes": [
       0,
       70,
@@ -13402,7 +13402,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppspp",
     "attributes": [
       0,
       5,
@@ -13499,7 +13499,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprrrp\nrrsrr\nprrrp\npprpp",
     "attributes": [
       30,
       40,
@@ -13516,7 +13516,7 @@
     "extra-description": "The Drone locks onto an enemy until the enemy is defeated or until the skill is over, then returns to the Operator",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrp\npsrrrp\nprrrrp",
     "attributes": [
       20,
       45,
@@ -13639,7 +13639,7 @@
     "extra-description": "Attack range becomes 4 adjacent tiles, ASPD +40, gains 45% Physical Dodge, and attacks all blocked enemies",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       0,
       10,
@@ -13741,7 +13741,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       10,
       17,
@@ -13792,7 +13792,7 @@
     "extra-description": "Skill activation grants 8 ammo and the skill ends when all ammo is used (Can manually deactivate skill)",
     "type": "offensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       0,
       8,
@@ -13843,7 +13843,7 @@
     "extra-description": "During the skill, 90% of Physical and Arts damage taken by Operator is transfered to the Coretton with the lowest HP. Can attack Sleeping enemies; deploying an Operator on a Coretton's location will instantly defeat them.",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrp\nrrrr\nsrrr\nrrrr\nrrp",
     "attributes": [
       30,
       37,
@@ -13877,7 +13877,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrpp\nprrrrrp\nprsrrrp\nprrrrrp\nprrrrpp",
     "attributes": [
       53,
       60,
@@ -13945,7 +13945,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       35,
       55,
@@ -13979,7 +13979,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       25,
       35,
@@ -14064,7 +14064,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrpp\npsrrrp\npprrpp",
     "attributes": [
       30,
       50,
@@ -14115,7 +14115,7 @@
     "extra-description": "Skill activation grants 33 ammo and the skill ends when all ammo are used (Can manually deactivate skill)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "rrrpp\nrrrrp\nsrrrr\nrrrrp\nrrrpp",
     "attributes": [
       24,
       30,
@@ -14285,7 +14285,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       null,
       null,
@@ -14319,7 +14319,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       42,
       50,
@@ -14438,7 +14438,7 @@
     "extra-description": "",
     "type": "defensive",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       4,
       4,
@@ -14523,7 +14523,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prpppp\nprrppp\nprrrpp\npsrrrp\nprrrpp\nprrppp\nprpppp",
     "attributes": [
       75,
       90,
@@ -14540,7 +14540,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrr\nrrrr\nsrrr\nrrrr\nprrr",
     "attributes": [
       31,
       40,
@@ -14557,7 +14557,7 @@
     "extra-description": "Gradually lose HP (HP loss caps at 20%/second after 60 seconds); Unlimited duration",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "psrrrp",
     "attributes": [
       0,
       5,
@@ -14693,7 +14693,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrppp\nprrrpp\npsrrrp\nprrrpp\nprrppp",
     "attributes": [
       20,
       42,
@@ -14727,7 +14727,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrpp\npsrrp\nprrpp",
     "attributes": [
       15,
       40,
@@ -14761,7 +14761,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       null,
       null,
@@ -14778,7 +14778,7 @@
     "extra-description": "If an enemy has been defeated while skill is active, Trait effect is not reset when skill expires. This can be manually deactivated. (Skill can be halted at any time while active)",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrpp\npsrrp\nprrpp",
     "attributes": [
       10,
       25,
@@ -14931,7 +14931,7 @@
     "extra-description": "Can store 3 charges",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       0,
       4,
@@ -14982,7 +14982,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrpp\nprrrrp\npsrrrp\nprrrrp\nprrrpp",
     "attributes": [
       60,
       80,
@@ -15050,7 +15050,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "ppprppp\npprrrpp\nprrrrrp\nrrrsrrr\nprrrrrp\npprrrpp\nppprppp",
     "attributes": [
       55,
       80,
@@ -15084,7 +15084,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "auto",
-    "range-extension": "",
+    "range-extension": "ppprppp\nppprppp\nppprppp\nrrrsrrr\nppprppp\nppprppp\nppprppp",
     "attributes": [
       0,
       15,
@@ -15152,7 +15152,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrrp\npsrrrp\npprrrp",
     "attributes": [
       20,
       25,
@@ -15254,7 +15254,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrrrp\npsrrrrp\nprrrrrp",
     "attributes": [
       45,
       60,
@@ -15339,7 +15339,7 @@
     "extra-description": "Each time this skill is activated, the next skill use has an additional ASPD +40, stacking up to 2 times",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "pprrp\npsrrp\npprrp",
     "attributes": [
       18,
       25,
@@ -15356,7 +15356,7 @@
     "extra-description": "Max 2 charges",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nprsrp\nprrrp",
     "attributes": [
       9,
       10,
@@ -15441,7 +15441,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       8,
       20,
@@ -15560,7 +15560,7 @@
     "extra-description": "",
     "type": "",
     "activation": "passive",
-    "range-extension": "",
+    "range-extension": "pprpp\nprsrp\npprpp",
     "attributes": [
       null,
       null,
@@ -15611,7 +15611,7 @@
     "extra-description": "",
     "type": "automatic",
     "activation": "manual",
-    "range-extension": "",
+    "range-extension": "prrrp\nrrrrr\nrrsrr\nrrrrr\nprrrp",
     "attributes": [
       0,
       20,

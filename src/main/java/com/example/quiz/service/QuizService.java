@@ -59,7 +59,7 @@ public class QuizService {
             return new QuestionDto(skill.getId(), skill.getName(), imageUrls.url(skill.getIcon()));
         } else if (mode.equals("descriptions")) {
             return new QuestionDto(skill.getId(), skill.getName(), skill.getDescription(), skill.getExtraDescription(), skill.getType(), skill.getActivation(),
-                    imageUrls.url(skill.getRangeExtension()), skill.getInitialSp(), skill.getSpCost(), skill.getDuration());
+                    skill.getRangeExtension(), skill.getInitialSp(), skill.getSpCost(), skill.getDuration());
         } else {
             throw new IllegalStateException("Question request not accepted");
         }

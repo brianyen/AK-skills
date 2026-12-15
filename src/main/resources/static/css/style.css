@@ -64,6 +64,12 @@ body {
     border-radius: 5px;
     padding: 3px;
 }
+#description-range {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+    gap: 0px;
+}
 #description-text {
     display: block;
     white-space: pre-line;
@@ -231,4 +237,22 @@ body {
 }
 .play-button:hover {
     outline: 4px solid #4b334b;
+}
+.range-extension-row {
+    display: flex;
+}
+.range-extension-cell {
+    min-width: 13px;
+    min-height: 13px;
+    margin: 2px;
+}
+.range-empty-cell {
+    border: 2px solid transparent;
+}
+.range-self-cell {
+    border: 2px solid #3cbeff;
+    background-color: #3cbeff;
+}
+.range-cell {
+    border: 2px solid #aeaeae;
 }
