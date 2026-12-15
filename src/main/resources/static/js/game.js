@@ -202,7 +202,7 @@ function displayDescription(description) {
             break;
     }
 
-    if (description["rangeExtension"] === "/images/") {
+    if (description["rangeExtension"].at(-1) === "/") {
         questionDescriptionRangeEl.display = "none";
     } else {
         questionDescriptionRangeEl.display = "block";
@@ -250,9 +250,9 @@ function submitAnswer(id) {
         answerPortraitEl.src = data["portraitUrls"][0];
 
         if (answerPortraitEl.complete) {
-            imageCallback();
+            imageCallback(data);
         } else {
-            answerPortraitEl.addEventListener("load", () => {imageCallback(data)});
+            answerPortraitEl.addEventListener("load", () => {imageCallback(data)}, { once: true });
             answerPortraitEl.addEventListener("error", () => {console.log("An error occurred loading the image")});
         }
     })
