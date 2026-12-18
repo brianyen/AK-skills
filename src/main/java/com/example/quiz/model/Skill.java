@@ -1,11 +1,12 @@
 package com.example.quiz.model;
 
+import org.springframework.data.domain.Persistable;
 import jakarta.persistence.*;
 import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-public class Skill {
+public class Skill implements Persistable<String> {
 
     @Id
     private String id;
@@ -26,6 +27,9 @@ public class Skill {
     private Double initialSp;
     private Double spCost;
     private Double duration;
+
+    @Transient
+    private boolean isNew = true;
 
     @ManyToMany
     @JoinTable(
@@ -63,6 +67,7 @@ public class Skill {
         this.duration = duration;
     }
 
+    @Override
     public String getId() { return id; }
     public String getName() { return name; }
     public String getDescription() { return description; }
@@ -75,4 +80,11 @@ public class Skill {
     public Double getSpCost() { return spCost; }
     public Double getDuration() { return duration; }
     public Set<GameCharacter> getCharacters() { return characters; }
+
+    @Override
+    public boolean isNew() { return isNew; }
+
+    @PostLoad
+    @PostPersist
+    void markNotNew() { this.isNew = false; }
 }
