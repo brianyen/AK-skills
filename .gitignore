@@ -5,5 +5,5 @@ target/
 .DS_Store
 Thumbs.db
 *.log
-scripts/.cache/
+scripts/
 src/main/resources/static/images
